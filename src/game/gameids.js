@@ -11,12 +11,12 @@
 function gamedat_ids_general(gamedat_ids)
 {
     gamedat_ids.GAMEID = 'sorcerer-r13-s851021';
-    gamedat_ids.MAX_OBJECTS = 250;         // "Object count"
-    gamedat_ids.MAX_GLOBALS = 158;         // 1+LastGlobal
-    gamedat_ids.DICT_START = 15137;        // header word $08
+    gamedat_ids.MAX_OBJECTS = 255;         // "Object count"
+    gamedat_ids.MAX_GLOBALS = 204;         // 1+LastGlobal
+    gamedat_ids.DICT_START = 0x3BCA;       // header word $08
     gamedat_ids.DICT_WORD_SIZE = 7;
-    gamedat_ids.PROP_TABLE_START = 0x0BB8; // prop address for first obj
-    gamedat_ids.PROP_TABLE_END = 0x2270;   // just before globals, header $0C-1
+    gamedat_ids.PROP_TABLE_START = 0x0BE5; // prop address for first obj
+    gamedat_ids.PROP_TABLE_END = 0x25DF;   // just before globals, header $0C-1
 }
 
 /* Set up values defined in the ZIL code. This must be called after
