@@ -81,7 +81,7 @@ Object 46 STONE-HUT
 Object 47 TURRET
 Object 48 MAMMOTH-CAVERN
 Object 49 ROOMS
-# Object 50: "Hallway" HALLWAY-1 HALLWAY-2
+Object 50 HALLWAY-2
 Object 51 CHIMNEY
 Object 52 HIGHWAY
 Object 53 DORN-BEAST
@@ -98,7 +98,7 @@ Object 63 SILVER-DOOR
 Object 64 BAT-GUANO
 Object 65 ROPE
 Object 66 ROAD
-# Object 67: "Hallway" HALLWAY-1 HALLWAY-2
+Object 67 HALLWAY-1
 Object 68 SKY
 Object 69 COAL
 Object 70 GLOBAL-OBJECTS
@@ -297,7 +297,6 @@ Object 255 GLASS-MAZE
 # Attribute X LIGHTBIT
 # Attribute X MUNGBIT
 # Attribute X NARTICLEBIT
-# Attribute X NDESCBIT
 # Attribute X NONLANDBIT
 # Attribute X ONBIT
 # Attribute X OPENBIT
@@ -305,7 +304,6 @@ Object 255 GLASS-MAZE
 # Attribute X RLANDBIT
 # Attribute X SCROLLBIT
 # Attribute X SEARCHBIT
-# Attribute X SPELLBIT
 # Attribute X SURFACEBIT
 # Attribute X TAKEBIT
 # Attribute X TOOLBIT
@@ -318,30 +316,35 @@ Object 255 GLASS-MAZE
 # Attribute X WEAPONBIT
 # Attribute X WEARBIT
 
-# Property X ACTION
-# Property X ADJECTIVE
-# Property X CAPACITY
+Attribute 7 SPELLBIT
+Attribute 9 NDESCBIT
+
 # Property X CONTFCN
-# Property X COUNT
 # Property X DESCFCN
-# Property X DOWN
-# Property X EAST
-# Property X FDESC
-# Property X GLOBAL
-# Property X IN
-# Property X LDESC
-# Property X NE
-# Property X NORTH
-# Property X NW
-# Property X OUT
-# Property X PSEUDO
-# Property X SIZE
-# Property X SOUTH
-# Property X SW
-# Property X SYNONYM
-# Property X TEXT
-# Property X UP
-# Property X WEST
+
+Property 6 COUNT  INT
+Property 7 TEXT  STR
+Property 8 ADJECTIVE  ADJS
+Property 9 ACTION  RTN
+Property 10 CAPACITY  INT
+Property 11 SIZE  INT
+Property 13 PSEUDO  WORDRTNS
+Property 14 LDESC  STR
+Property 15 FDESC  STR
+Property 17 GLOBAL  OBJS
+Property 19 SYNONYM  WORDS
+Property 20 OUT  DIR
+Property 21 IN  DIR
+Property 22 DOWN  DIR
+Property 23 UP  DIR
+Property 24 NW  DIR
+Property 25 WEST  DIR
+Property 26 SW  DIR
+Property 27 SOUTH  DIR
+Property 28 SE  DIR
+Property 29 EAST  DIR
+Property 30 NE  DIR
+Property 31 NORTH  DIR
 
 Global 0 HERE  OBJ
 Global 1 SCORE
