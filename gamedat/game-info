@@ -17,3 +17,16 @@
 # Source files in arbitrary (alphabetical) order.
 # The second number is the order that code is generated in the game file.
 # (Which is, usually, the same order that the files are included.)
+SourceFile 1 sorcerer.zil   1
+SourceFile 2 belboz.zil     8
+SourceFile 3 coal.zil      12
+SourceFile 4 end.zil       13
+SourceFile 5 fort.zil       9
+SourceFile 6 globals.zil    6
+SourceFile 7 guild.zil      7
+SourceFile 8 maze.zil      11
+SourceFile 9 misc.zil       2
+SourceFile 10 park.zil     10
+SourceFile 11 parser.zil    3
+SourceFile 12 syntax.zil    4
+SourceFile 13 verbs.zil     5
