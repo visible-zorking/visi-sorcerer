@@ -10,7 +10,7 @@
  */
 function gamedat_ids_general(gamedat_ids)
 {
-    gamedat_ids.GAMEID = 'game-rXX-sXXXXXX';
+    gamedat_ids.GAMEID = 'sorcerer-r13-s851021';
     gamedat_ids.MAX_OBJECTS = 250;         // "Object count"
     gamedat_ids.MAX_GLOBALS = 158;         // 1+LastGlobal
     gamedat_ids.DICT_START = 15137;        // header word $08

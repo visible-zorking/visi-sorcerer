@@ -1,5 +1,5 @@
 {
-  "name": "VisiZork-GAME",
+  "name": "VisiZork-Sorcerer",
   "version": "1.0",
   "description": "An interactive fiction visualizer",
   "author": "Andrew Plotkin <erkyrath@eblong.com>",
@@ -10,10 +10,10 @@
     "buildts": "pnpm exec tsc && pnpm exec rollup -c",
     "minify": "./minify gamedat.js && ./minify lib.js && ./minify glkio.js && ./minify ifvms.js && ./minify gnusto.js && ./minify parchment.js",
     "builddata": "npm run recreate-gamedata && npm run rearrange-tables && npm run recolor-source && pnpm run regenerate-commentary && pnpm run reparse-map",
-    "buildstatic": "python3 visiterp/pyana/wimshurst.py --dist ../dist --title 'TITLE'",
-    "recreate-gamedata": "python3 visiterp/pyana/parse.py --game GAME-rX-sXXXXXX -z gamesrc/GAME.zil --obj --dict --grammar --txd --gamedat",
-    "rearrange-tables": "python3 visiterp/pyana/parse.py --game GAME-rX-sXXXXXX -z gamesrc/GAME.zil --zcode gamedat/GAME-rX-sXXXXXX.z3 --gamedat",
-    "recolor-source": "python3 visiterp/pyana/parse.py --game GAME-rX-sXXXXXX -z gamesrc/GAME.zil --src --reindent",
+    "buildstatic": "python3 visiterp/pyana/wimshurst.py --dist ../dist --title 'Sorcerer'",
+    "recreate-gamedata": "python3 visiterp/pyana/parse.py --game sorcerer-r13-s851021 -z gamesrc/sorcerer.zil --obj --dict --grammar --txd --gamedat",
+    "rearrange-tables": "python3 visiterp/pyana/parse.py --game sorcerer-r13-s851021 -z gamesrc/sorcerer.zil --zcode gamedat/sorcerer-r13-s851021.z3 --gamedat",
+    "recolor-source": "python3 visiterp/pyana/parse.py --game sorcerer-r13-s851021 -z gamesrc/sorcerer.zil --src --reindent",
     "regenerate-commentary": "python3 visiterp/pyana/comgen.py gamedat/commentary",
     "reparse-map": "python3 visiterp/pyana/mapparse.py gamedat/base-map.svg"
   },
