@@ -288,15 +288,12 @@ Object 253 BELBOZ-HIDEOUT
 Object 254 HALL-OF-CARVINGS
 Object 255 GLASS-MAZE
 
-# Attribute X ACTORBIT
 # Attribute X CLIMBBIT
 # Attribute X CONTBIT
 # Attribute X DOORBIT
 # Attribute X INSIDEBIT
-# Attribute X INVISIBLE
 # Attribute X LIGHTBIT
 # Attribute X MUNGBIT
-# Attribute X NARTICLEBIT
 # Attribute X NONLANDBIT
 # Attribute X ONBIT
 # Attribute X OPENBIT
@@ -307,7 +304,6 @@ Object 255 GLASS-MAZE
 # Attribute X SURFACEBIT
 # Attribute X TAKEBIT
 # Attribute X TOOLBIT
-# Attribute X TOUCHBIT
 # Attribute X TRANSBIT
 # Attribute X TRYTAKEBIT
 # Attribute X VEHBIT
@@ -318,9 +314,11 @@ Object 255 GLASS-MAZE
 
 Attribute 7 SPELLBIT
 Attribute 9 NDESCBIT
+Attribute 10 NARTICLEBIT
+Attribute 18 TOUCHBIT
+Attribute 19 INVISIBLE
+Attribute 31 ACTORBIT
 
-# Property X CONTFCN
-# Property X DESCFCN
 
 Property 6 COUNT  INT
 Property 7 TEXT  STR
@@ -328,10 +326,13 @@ Property 8 ADJECTIVE  ADJS
 Property 9 ACTION  RTN
 Property 10 CAPACITY  INT
 Property 11 SIZE  INT
+Property 12 CONTFCN  RTN
 Property 13 PSEUDO  WORDRTNS
 Property 14 LDESC  STR
 Property 15 FDESC  STR
+Property 16 ADVFCN  RTN
 Property 17 GLOBAL  OBJS
+Property 18 DESCFCN  RTN
 Property 19 SYNONYM  WORDS
 Property 20 OUT  DIR
 Property 21 IN  DIR
