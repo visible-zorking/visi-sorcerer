@@ -7,6 +7,17 @@ export function sourceloc_start() : string
 
 // Presentation order. Filenames must match game-info!
 export const sourcefile_presentation_list: string[] = [
-    'game.zil',
-    //...more files...
+    'sorcerer.zil',
+    'belboz.zil',
+    'guild.zil',
+    'fort.zil',
+    'maze.zil',
+    'park.zil',
+    'coal.zil',
+    'end.zil',
+    'misc.zil',
+    'globals.zil',
+    'parser.zil',
+    'syntax.zil',
+    'verbs.zil',
 ];
