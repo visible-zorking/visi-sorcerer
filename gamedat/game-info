@@ -288,6 +288,60 @@ Object 253 BELBOZ-HIDEOUT
 Object 254 HALL-OF-CARVINGS
 Object 255 GLASS-MAZE
 
+# Attribute X ACTORBIT
+# Attribute X CLIMBBIT
+# Attribute X CONTBIT
+# Attribute X DOORBIT
+# Attribute X INSIDEBIT
+# Attribute X INVISIBLE
+# Attribute X LIGHTBIT
+# Attribute X MUNGBIT
+# Attribute X NARTICLEBIT
+# Attribute X NDESCBIT
+# Attribute X NONLANDBIT
+# Attribute X ONBIT
+# Attribute X OPENBIT
+# Attribute X READBIT
+# Attribute X RLANDBIT
+# Attribute X SCROLLBIT
+# Attribute X SEARCHBIT
+# Attribute X SPELLBIT
+# Attribute X SURFACEBIT
+# Attribute X TAKEBIT
+# Attribute X TOOLBIT
+# Attribute X TOUCHBIT
+# Attribute X TRANSBIT
+# Attribute X TRYTAKEBIT
+# Attribute X VEHBIT
+# Attribute X VIALBIT
+# Attribute X VOWELBIT
+# Attribute X WEAPONBIT
+# Attribute X WEARBIT
+
+# Property X ACTION
+# Property X ADJECTIVE
+# Property X CAPACITY
+# Property X CONTFCN
+# Property X COUNT
+# Property X DESCFCN
+# Property X DOWN
+# Property X EAST
+# Property X FDESC
+# Property X GLOBAL
+# Property X IN
+# Property X LDESC
+# Property X NE
+# Property X NORTH
+# Property X NW
+# Property X OUT
+# Property X PSEUDO
+# Property X SIZE
+# Property X SOUTH
+# Property X SW
+# Property X SYNONYM
+# Property X TEXT
+# Property X UP
+# Property X WEST
 
 Global 0 HERE  OBJ
 Global 1 SCORE
