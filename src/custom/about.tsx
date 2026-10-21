@@ -96,7 +96,7 @@ export function AboutPage()
                     {' '}<a className="Internal" href="#" onClick={ (ev)=>evhan_click_tab(ev, 'objtree') }>World</a>{' '}
                     tab for a start.
                     This shows every object and room in the game.
-                    You, the Adventurer, are in the topmost room:{' '}
+                    You, the Protagonist, are in the topmost room:{' '}
                     <code>{ curroom }</code>.
                     Listed with you are the objects you
                     can see.{' '}
@@ -154,17 +154,16 @@ export function AboutPage()
                     (For &#x201C;Zork Implementation Language&#x201D;.)
                 </p>
                 <p>
-                    This is the first known version, released in 1982.
-                    (The serial number
-                    &#x201C;820901&#x201D; shows the compile date.)
-                    A slightly later release (&#x201C;821021&#x201D;)
-                    was included in the &#x201C;
+                    This is the version which was included in the &#x201C;
                     <ExtWebLink url={ 'https://archive.org/details/lost-treasures-of-infocom' } text={ 'Lost Treasures of Infocom' } />
-                    &#x201D; collection and later collections.
+                    &#x201D; collection. A slightly updated version was
+                    included in the &#x201C;
+                    <ExtWebLink url={ 'https://archive.org/details/InfocomClassicTextAdventureMasterpieces1996JewelCaseArt' } text={ 'Masterpieces' } />
+                    &#x201D; collection, which is more common.
                     However, we do not have the source code for that
-                    release, so I selected the original for this exhibit.
+                    release, so I selected the Lost Treasures version for this exhibit.
                     Archived evidence indicates that Infocom continued
-                    updating the source through XXXX.
+                    updating the source through 1986.
                 </p>
                 <h2>Sources and acknowledgements</h2>
                 <p>
@@ -221,7 +220,7 @@ export function AboutPage()
                 <p>
                     Aside from the above, the Visible Zorker is copyright
                     2025-2026 by Andrew Plotkin. MIT license;{' '}
-                    <ExtWebLink url={ 'https://github.com/visible-zorking/visi-starcross' } text={ 'Github repo' } />.
+                    <ExtWebLink url={ 'https://github.com/visible-zorking/visi-sorcerer' } text={ 'Github repo' } />.
                 </p>
                 <h2>Patreon supporters</h2>
                 <ul className="PatreonList">
