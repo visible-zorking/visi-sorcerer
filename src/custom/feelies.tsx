@@ -122,11 +122,11 @@ export function FeeliesPage()
                     </dd>
                     <dt>Dryad</dt>
                     <dd>
-                        Also called "tree sprite". Beautiful, shy.
+                        Also called "tree sprite". Beautifully shy.
                         Many spend lifetime under one
                         tree. If coaxed, may reveal location of
                         forest treasures. Will fight
-                        only in self defense and only in large
+                        only in self-defense and only in large
                         numbers, pelting foes with tons
                         of rose petals. When awake, dryads are 
                         {' '}<i>black - gray - white - red - red</i>.
@@ -144,7 +144,7 @@ export function FeeliesPage()
                     <dt>Hellhound</dt>
                     <dd>
                         Fast, fierce, and capable of devouring a
-                        human 12 times its size in 3.5
+                        human 12 times its size in 3&#xBD;
                         seconds. Normally inhabits burnt-out or
                         enchanted woods and rarely
                         ventures beyond its own turf, even in
@@ -164,10 +164,10 @@ export function FeeliesPage()
                     </dd>
                     <dt>Nabiz</dt>
                     <dd>
-                        A nabiz is mostly mouth, and that mouth
+                        A nabiz is mostly mouth, and that
                         is mostly teeth. Instinctively
-                        attack's enemy's weak point. Contrary to
-                        folk lore, cannot fly, but
+                        attacks enemy's weak point. Contrary to
+                        folklore, cannot fly, but
                         leaps vast distances. Is repulsed by the
                         color blue; hence that color's
                         popularity in adventurers' garb. Nabiz are 
