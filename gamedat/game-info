@@ -288,11 +288,8 @@ Object 253 BELBOZ-HIDEOUT
 Object 254 HALL-OF-CARVINGS
 Object 255 GLASS-MAZE
 
-# Attribute X LIGHTBIT
-# Attribute X MUNGBIT
-# Attribute X NONLANDBIT
-# Attribute X RLANDBIT
 
+Attribute 3 NONLANDBIT
 Attribute 4 VIALBIT
 Attribute 5 SCROLLBIT
 Attribute 6 INSIDEBIT
@@ -309,12 +306,15 @@ Attribute 16 TRYTAKEBIT
 Attribute 17 SURFACEBIT
 Attribute 18 TOUCHBIT
 Attribute 19 INVISIBLE
+Attribute 20 MUNGBIT
 Attribute 21 WEARBIT
 Attribute 22 READBIT
 Attribute 23 TAKEBIT
 Attribute 24 DOORBIT
+Attribute 25 LIGHTBIT
 Attribute 26 TOOLBIT
 Attribute 27 CONTBIT
+Attribute 28 RLANDBIT
 Attribute 29 VEHBIT
 Attribute 30 WEAPONBIT
 Attribute 31 ACTORBIT
