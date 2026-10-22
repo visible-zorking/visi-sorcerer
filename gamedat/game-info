@@ -572,3 +572,19 @@ RoutineType - SYNTAX-FOUND GLINE
 RoutineType - WT? WORD PSTYPE P1TYPE
 
 RoutineType - JIGS-UP STR -
+
+
+# Map connections that don't come directly from room properties.
+# (These are used for the "list rooms in order of closeness to you"
+# display tab.)
+
+MapExtraConn - TWISTED-FOREST DISTANT YOUR-QUARTERS
+MapExtraConn - YOUR-QUARTERS DISTANT TWISTED-FOREST
+
+MapExtraConn - MINE-FIELD SOUTH FOREST-EDGE
+
+MapExtraConn - PARK-ENTRANCE WEST EAST-END-OF-MIDWAY
+MapExtraConn - TOLL-GATE EAST OUTSIDE-STORE
+
+MapExtraConn - SOOTY-ROOM EAST COAL-BIN-ROOM
+MapExtraConn - COAL-BIN-ROOM WEST SOOTY-ROOM
