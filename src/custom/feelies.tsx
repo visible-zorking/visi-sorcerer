@@ -89,28 +89,141 @@ export function FeeliesPage()
                 <p>
                     <i>Sorcerer</i> originally came with a ###
                 </p>
+                <dl className="InfoText">
+                    <dt>Bloodworm</dt>
+                    <dd>
+                        Found in shallow underground pools;
+                        often mistaken for mossy boulders.
+                        Pointy, retractable fangs can extend
+                        up to 32". Most bloodworms are
+                        repelled by the smell of boiled chives.
+                        Bloodworms are usually
+                        {' '}<i>white - gray - black - red - black</i>.
+                    </dd>
+                    <dt>Brogmoid</dt>
+                    <dd>
+                        In rare cases, these squat creatures can achieve
+                        intelligence level of a
+                        3-year-old human. Often seen in wild foraging
+                        in huge packs for edible
+                        rocks. Live much longer in captivity; can even
+                        be trained to perform simple tasks. Usually
+                        {' '}<i>red - purple - red - black - purple</i>.
+                    </dd>
+                    <dt>Dorn</dt>
+                    <dd>
+                        Can paralyze with a single glare from
+                        its powerful eyes (range: roughly
+                        3' for young beasts to 20' for adults).
+                        Dorns commonly inhabit crags and
+                        shadows near cliff bases. According to the last
+                        words of dying explorers, dorn beasts are
+                        {' '}<i>gray - purple - black - gray - white</i>.
+                    </dd>
+                    <dt>Dryad</dt>
+                    <dd>
+                        Also called "tree sprite". Beautiful, shy.
+                        Many spend lifetime under one
+                        tree. If coaxed, may reveal location of
+                        forest treasures. Will fight
+                        only in self defense and only in large
+                        numbers, pelting foes with tons
+                        of rose petals. When awake, dryads are 
+                        {' '}<i>black - gray - white - red - red</i>.
+                    </dd>
+                    <dt>Grue</dt>
+                    <dd>
+                        A sinister, lurking presence in the dark
+                        places of the earth. Favorite
+                        snack is unwary Enchanters. Fears light:
+                        No grue has ever been seen by
+                        the light of day. Toxicologists believe that
+                        grues are probably 
+                        {' '}<i>black - black - red - black - purple</i>.
+                    </dd>
+                    <dt>Hellhound</dt>
+                    <dd>
+                        Fast, fierce, and capable of devouring a
+                        human 12 times its size in 3.5
+                        seconds. Normally inhabits burnt-out or
+                        enchanted woods and rarely
+                        ventures beyond its own turf, even in
+                        pursuit of prey. Hellhounds are
+                        {' '}<i>purple - white - gray - red - gray</i>.
+                    </dd>
+                    <dt>Kobold</dt>
+                    <dd>
+                        Lives in small tribes in caverns and very
+                        dark forests. Similar to
+                        paskald, except middle toe is shorter than
+                        toes that flank it; also, far
+                        more belligerent. If attacked, will fight
+                        back; if not attacked, will
+                        fight back anyway. Coloration: 
+                        {' '}<i>red - purple - black - purple - red</i>.
+                    </dd>
+                    <dt>Nabiz</dt>
+                    <dd>
+                        A nabiz is mostly mouth, and that mouth
+                        is mostly teeth. Instinctively
+                        attack's enemy's weak point. Contrary to
+                        folk lore, cannot fly, but
+                        leaps vast distances. Is repulsed by the
+                        color blue; hence that color's
+                        popularity in adventurers' garb. Nabiz are 
+                        {' '}<i>purple - black - black - black - red</i>.
+                    </dd>
+                    <dt>Orc</dt>
+                    <dd>
+                        Erstwhile warring race who became civilized
+                        through their fondness for
+                        computer adventure games. Although a small
+                        fraction (Hi-Res Orcs) enjoy
+                        graphics adventures, the vast majority
+                        (Orcs of Zork) prefer text games.
+                        By the light of a CRT screen, orcs are 
+                        {' '}<i>red - gray - purple - gray - red</i>.
+                    </dd>
+                    <dt>Rotgrub</dt>
+                    <dd>
+                        Less than 1" long; smells like very cheap
+                        old cheese; impervious to all
+                        forms of magic. Hides in food until ingested,
+                        then burrows straight to
+                        victim's brain and feeds for years before
+                        death mercifully arrives.
+                        Common household rotgrubs are 
+                        {' '}<i>gray - red - gray - purple - red</i>.
+                    </dd>
+                    <dt>Surmin</dt>
+                    <dd>
+                        Characterized by malodorous breath, lice-ridden
+                        fur, and general
+                        repulsiveness. If allowed to approach close
+                        enough, can bore its victims
+                        to death by reciting Greater Borphee County
+                        Penal Codes. A newly-shaved surmin is 
+                        {' '}<i>black - black - purple - red - black</i>.
+                    </dd>
+                    <dt>Yipple</dt>
+                    <dd>
+                        Master of disguise, able to change form.
+                        In the wild, may bite if
+                        disturbed. Violently allergic to many kinds
+                        of animal wastes. Tame
+                        yipples make wonderful pets, but should be
+                        kept out of cookie jar when
+                        guests visit. On a white background, yipples look 
+                        {' '}<i>gray - purple - white - purple - black</i>.
+                    </dd>
+                </dl>
                 <p>
                     For a scan of the complete manual, visit the{' '}
                     <ExtWebLink url={ 'https://infodoc.plover.net/manuals/temp/sorcerer.pdf' } text={ 'InfoDoc Project' } />.
                     For high-resolution scans, visit the{' '}
                     <ExtWebLink url={ 'https://archive.org/details/Infocom_Sorcerer/' } text={ 'Internet Archive' } />.
                 </p>
-                <FeelieLink url={ 'spell-list-outside.jpeg' } width={ 250 } height={ 145 } text={ 'Parchment, folded' } />
-                <FeelieLink url={ 'spell-list-inside.jpeg' } width={ 250 } height={ 640 } text={ 'Parchment, unfolded' } />
             </div>
         </div>
     );
-}
-
-function FeelieLink({ url, text, width, height } : { url:string, text:string, width:number, height:number })
-{
-    return (
-        <p className="Feelie">
-            <a href={ './pic/'+url } target="_blank">
-                <img src={ './pic/thumb/'+url } width={ width } height={ height } />
-            </a>
-            <br/>
-            <a href={ './pic/'+url } target="_blank">{ text }</a>
-        </p>
-    )
 }
