@@ -1,0 +1,3 @@
+window.gamedat_sourcefile_keymap = {"sorcerer.zil":"A","belboz.zil":"B","coal.zil":"C","end.zil":"D","fort.zil":"E","globals.zil":"F","guild.zil":"G","maze.zil":"H","misc.zil":"I","park.zil":"J","parser.zil":"K","syntax.zil":"L","verbs.zil":"M"};
+window.gamedat_sourcefile_capkeymap = {"SORCERER":"A","BELBOZ":"B","COAL":"C","END":"D","FORT":"E","GLOBALS":"F","GUILD":"G","MAZE":"H","MISC":"I","PARK":"J","PARSER":"K","SYNTAX":"L","VERBS":"M"};
+window.gamedat_sourcefile_revkeymap = {"A":"sorcerer.zil","B":"belboz.zil","C":"coal.zil","D":"end.zil","E":"fort.zil","F":"globals.zil","G":"guild.zil","H":"maze.zil","I":"misc.zil","J":"park.zil","K":"parser.zil","L":"syntax.zil","M":"verbs.zil"};
