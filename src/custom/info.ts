@@ -71,7 +71,7 @@ export const infotater_text: InfoCell[] = [
     },
     {
         name: 'Orc',
-        text: 'Erstwhile warring race who became civilized through their fondness for computer adventure games. Although a small fraction (Hi-Res Orcs) enjoy graphics adventures, the vast majority (Orcs of Zork) prefer text games. By the light of a CRT screen, orcs are',
+        text: 'Erstwhile warring race who became civilized through their fondness for computer adventure games. Although a small faction (Hi-Res Orcs) enjoy graphics adventures, the vast majority (Orcs of Zork) prefer text games. By the light of a CRT screen, orcs are',
         colors: ['red', 'gray', 'purple', 'gray', 'red'],
     },
     {
