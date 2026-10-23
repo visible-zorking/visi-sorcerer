@@ -31,7 +31,7 @@ export type InfoCell = {
 export const infotater_text: InfoCell[] = [
     {
         name: 'Bloodworm',
-        text: 'Found in shallow underground pools; often mistaken for mossy boulders. Pointy, retractable fangs can extend up to 32". Most bloodworms are repelled by the smell of boiled chives. Bloodworms are usually',
+        text: 'Found in shallow underground pools; often mistaken for mossy boulders. Pointy, retractable fangs can extend up to 32\u201D. Most bloodworms are repelled by the smell of boiled chives. Bloodworms are usually',
         colors: ['white', 'gray', 'black', 'red', 'black'],
     },
     {
@@ -46,7 +46,7 @@ export const infotater_text: InfoCell[] = [
     },
     {
         name: 'Dryad',
-        text: 'Also called "tree sprite". Beautifully shy. Many spend lifetime under one tree. If coaxed, may reveal location of forest treasures. Will fight only in self-defense and only in large numbers, pelting foes with tons of rose petals. When awake, dryads are',
+        text: 'Also called \u201Ctree sprite\u201D. Beautifully shy. Many spend lifetime under one tree. If coaxed, may reveal location of forest treasures. Will fight only in self-defense and only in large numbers, pelting foes with tons of rose petals. When awake, dryads are',
         colors: ['black', 'gray', 'white', 'red', 'red'],
     },
     {
@@ -76,7 +76,7 @@ export const infotater_text: InfoCell[] = [
     },
     {
         name: 'Rotgrub',
-        text: 'Less than 1" long; smells like very cheap old cheese; impervious to all forms of magic. Hides in food until ingested, then burrows straight to victim\u2019s brain and feeds for years before death mercifully arrives. Common household rotgrubs are',
+        text: 'Less than 1\u201D long; smells like very cheap old cheese; impervious to all forms of magic. Hides in food until ingested, then burrows straight to victim\u2019s brain and feeds for years before death mercifully arrives. Common household rotgrubs are',
         colors: ['gray', 'red', 'gray', 'purple', 'red'],
     },
     {
