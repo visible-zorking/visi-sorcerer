@@ -106,6 +106,12 @@ export function FeeliesPage()
                     <code>SPELLS</code>: List the spells you have memorized.
                     <br/>
                 </p>
+                <p>
+                    For a scan of the complete manual, visit the{' '}
+                    <ExtWebLink url={ 'https://infodoc.plover.net/manuals/temp/sorcerer.pdf' } text={ 'InfoDoc Project' } />.
+                    For high-resolution scans, visit the{' '}
+                    <ExtWebLink url={ 'https://archive.org/details/Infocom_Sorcerer/' } text={ 'Internet Archive' } />.
+                </p>
                 <h2>The Infotater</h2>
                 <p>
                     <i>Sorcerer</i> originally came with an
@@ -117,7 +123,7 @@ export function FeeliesPage()
                 </p>
                 <p>
                     (This sort of rotary chart is called a <i>volvelle</i> &#x2014;
-                    a much nicer name than &#x201C;infotater&#x201D; &#x2014;
+                    a much nicer word than &#x201C;infotater&#x201D; &#x2014;
                     which I always thought should be spelled
                     &#x201C;infotator&#x201D; anyhow. But never mind.)
                 </p>
@@ -131,12 +137,6 @@ export function FeeliesPage()
                 <dl className="InfoText">
                     { ells }
                 </dl>
-                <p>
-                    For a scan of the complete manual, visit the{' '}
-                    <ExtWebLink url={ 'https://infodoc.plover.net/manuals/temp/sorcerer.pdf' } text={ 'InfoDoc Project' } />.
-                    For high-resolution scans, visit the{' '}
-                    <ExtWebLink url={ 'https://archive.org/details/Infocom_Sorcerer/' } text={ 'Internet Archive' } />.
-                </p>
             </div>
         </div>
     );
