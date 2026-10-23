@@ -1,0 +1,36 @@
+.FeeliesPage h2 {
+    font-size: 110%;
+    font-family: "Libre Baskerville", serif;
+}
+
+.FeeliesPage h3 {
+    font-size: 95%;
+    font-family: "Libre Baskerville", serif;
+}
+
+.FeeliesPage hr {
+    border: none;
+    height: 2px;
+    background-color: #888;
+    margin: 40px 20px;
+}
+
+.FeeliesPage a {
+    color: #00C;
+}
+.DarkTheme .FeeliesPage a {
+    color: #88F;
+}
+
+
+.InfoText dl {
+}
+
+.InfoText dt {
+    font-weight: bold;
+    margin: 4px 0px;
+}
+
+.InfoText dd {
+    margin-left: 20px;
+}
