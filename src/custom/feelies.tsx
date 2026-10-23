@@ -98,8 +98,26 @@ export function FeeliesPage()
                 </p>
                 <h2>The Infotater</h2>
                 <p>
-                    <i>Sorcerer</i> originally came with a ###
+                    <i>Sorcerer</i> originally came with an
+                    &#x201C;Infotater&#x201D;, a code-wheel describing
+                    twelve magical creatures found around Antharia.
+                    As you turned the cardboard wheel, the name,
+                    description, and coloring of each beast showed through
+                    little windows.
                 </p>
+                <p>
+                    (This sort of rotary chart is called a <i>volvelle</i> &#x2014;
+                    a much nicer name than &#x201C;infotater&#x201D; &#x2014;
+                    which I always thought should be spelled
+                    &#x201C;infotator&#x201D; anyhow. But never mind.)
+                </p>
+                <p>
+                    The Infotater both helped set the stage and served
+                    as a copy-protection device.
+                    As you might expect, the information shown here is crucial
+                    to certain puzzles.
+                </p>
+                <hr />
                 <dl className="InfoText">
                     { ells }
                 </dl>
