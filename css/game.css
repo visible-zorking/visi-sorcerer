@@ -23,6 +23,42 @@
 }
 
 
+.InfoKey {
+    float: right;
+}
+
+.InfoKey .KeyLetter {
+    font-family: "Courier Prime", monospace;
+    line-height: 12px;
+    padding: 1px 4px 0px 4px;
+    border: 1px solid black;
+    border-radius: 12px;
+    margin: 0px 1px;
+}
+.DarkTheme .InfoKey .KeyLetter {
+    border: 1px solid white;
+}
+.InfoKey .Key_black {
+    color: #CCC;
+    background: black;
+}
+.InfoKey .Key_white {
+    color: #666;
+    background: white;
+}
+.InfoKey .Key_gray {
+    color: white;
+    background: #999;
+}
+.InfoKey .Key_red {
+    color: black;
+    background: #F33;
+}
+.InfoKey .Key_purple {
+    color: #F0D0FF;
+    background: #95F;
+}
+
 .InfoText dl {
 }
 
@@ -33,4 +69,5 @@
 
 .InfoText dd {
     margin-left: 20px;
+    margin-bottom: 8px;
 }

@@ -5,15 +5,25 @@ import { infotater_text } from './info';
 
 export function FeeliesPage()
 {
-    let ells = infotater_text.map((obj) => (
-        <React.Fragment key={ obj.name }>
-            <dt>{ obj.name }</dt>
-            <dd>
-                { obj.text }{' '}
-                <i>{ obj.colors.join(' - ') }</i>.
-            </dd>
-        </React.Fragment>
-    ));
+    let ells = infotater_text.map((obj) => {
+        let colorstr = obj.colors.join(' - ');
+        let index = 0;
+        let keys = obj.colors.map((wd) => {
+            return (
+                <span key={ index++ } className={ 'KeyLetter Key_'+wd }>{ wd[0].toUpperCase() }</span>
+            );
+        });
+        return (
+            <React.Fragment key={ obj.name }>
+                <div className="InfoKey">{ keys }</div>
+                <dt>{ obj.name }</dt>
+                <dd>
+                    { obj.text }{' '}
+                    <i>{ colorstr }</i>.
+                </dd>
+            </React.Fragment>
+        );
+    });
     
     return (
         <div className="ScrollContent">
