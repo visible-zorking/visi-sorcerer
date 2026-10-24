@@ -107,6 +107,11 @@ export function stack_call_arg_display(tag: string, value: number) : JSX.Element
         return (
             <ArgShowObject value={ value } />
         );
+        
+    case 'XYZMAZE':
+        return (
+            <VarShowMazeCoord value={ value } />
+        );
     }
 
     return null;
