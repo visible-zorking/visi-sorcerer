@@ -68,12 +68,16 @@ export function global_value_display(tag: string, value: number, glo: GlobalData
         if (rctx.zstate.globals[110] == 147) {  /* PRSA == WALK */
             return (
                 <VarShowProperty value={ value } />
-            )
+            );
         }
         return (
             <VarShowObject value={ value } />
-        )
-        
+        );
+
+    case 'XYZMAZE':
+        return (
+            <VarShowMazeCoord value={ value } />
+        );
     }
     
     return null;
@@ -97,14 +101,40 @@ export function stack_call_arg_display(tag: string, value: number) : JSX.Element
         }
         return (
             <ArgShowObject value={ value } />
-        )
+        );
         
     case 'PERFORMI':
         return (
             <ArgShowObject value={ value } />
-        )
+        );
     }
 
     return null;
+}
+
+const maze_coord_labels = [
+    'none',
+    'NWD', 'ND', 'NED',
+     'WD', 'OD',  'ED',
+    'SWD', 'SD', 'SED',
+    'NW-', 'N-', 'NE-',
+     'W-', 'O-',  'E-',
+    'SW-', 'S-', 'SE-',
+    'NWU', 'NU', 'NEU',
+     'WU', 'OU',  'EU',
+    'SWU', 'SU', 'SEU',
+];
+
+function VarShowMazeCoord({ value }: { value:number })
+{
+    if (value < 0 || value > 27) {
+        return (
+            <span>{ value }:<i>???</i></span>
+        );
+    }
+    
+    return (
+        <span>{ value }:<i>{ maze_coord_labels[value] }</i></span>
+    );
 }
 
