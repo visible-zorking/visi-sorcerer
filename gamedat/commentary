@@ -9,3 +9,27 @@
 
 ABOUT: Welcome to the commentary track!
 
+
+obj:DIAL: As the comment notes, the game uses the `DIAL` as a repository for all off-stage objects. (Consumed potions and scrolls, not-yet-found puzzle rewards, and so on.) Since the `DIAL` is not transparent, these objects are not visible in the [~obj:DIAL-ROOM]. They’re in the world tree, but not accessible to the player.
+	Why? No other game does this (as far as I’ve looked). [~rtn:MOBY-FIND] is a standard part of the Infocom parser and is used in the usual way. It’s true that *Sorcerer* has the `AIMFIZ` spell, which works on distant people – but so did *Enchanter*’s `ZIFMIA`, without any repository hack.
+	For now, this remains unexplained.
+
+
+rtn:MAZE-TO-TABLE: This routine shifts objects from [~obj:GLASS-MAZE] to the [glob:MAZE-TABLE] array when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
+
+rtn:TABLE-TO-MAZE: This routine shifts objects from the [glob:MAZE-TABLE] array to [~obj:GLASS-MAZE] when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
+	The routine initializes the `TABLE` local variable to the global [glob:MAZE-TABLE]. Doing this is the source of a hideous [bug in Infidel|https://blog.zarfhome.com/2026/10/infidel-goes-wild], and technically this routine suffers from the same bug. However, the `TABLE` variable is never used; the routine code refers directly to [glob:MAZE-TABLE]. So in *Sorcerer*, the bug has no effect. Objects go where they’re supposed to.
+
+glob:MAZE-TABLE: Objects are juggled to and from this array as you move around the Glass Maze. This allows the [~obj:GLASS-MAZE] room to represent 27 apparently-distinct maze cubicles. (See [rtn:TABLE-TO-MAZE], [rtn:TABLE-TO-MAZE].)
+
+obj:DORN-BEAST: The dorn-beast’s name was a reference to Mike Dornbrook, founder of the Zork Users Group and later Infocom’s marketing director. I do not know whether he has a hypnotic stare in real life.
+
+
+obj:LOCAL-OBJECTS: *Bug:* The [~obj:STAIRS] is defined as being in `LOCAL-OBJECTS`, rather than [~obj:LOCAL-GLOBALS]. This accidentally creates `LOCAL-OBJECTS` as a nameless object which cannot be referred to.
+
+obj:PARROT: This tries to use the word `PET` as an adjective. However, the dictionary entry lacks the adjective flag for some reason.
+
+obj:WHEEL: See the “Feelies” tab for the game package text of the Infotater.
+	This object tries to use the word `BOUND` as an adjective. However, the dictionary entry lacks the adjective flag for some reason.
+
+rtn:INFOTATER-NOTE: See the “Feelies” tab for the game package text of the Infotater.
