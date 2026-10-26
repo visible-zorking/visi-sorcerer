@@ -62,6 +62,26 @@ glob:SLEEPING: Set during your initial dream sequence.
 glob:RESURRECTING: This flag is set when `GASPAR` resurrects you, but only while you are being moved to [glob:RESURRECTION-ROOM]. Should you be resurrected in a dark room, the `RESURRECTING` flag prevents a grue from immediately devouring you. The flag is then cleared, so subsequent grue are your problem.
 
 
+glob:LIT: Whether the current location has light. Set by calling the [rtn:LIT?] routine.
+
+rtn:LIT?: Determine whether a given location has light. This is true if [glob:ALWAYS-LIT] is set, or if the room or anything in it has [attr:ONBIT].
+	This routine is used to set the [glob:LIT] variable.
+
+glob:ALWAYS-LIT: If set, the world is always illuminated.
+	This is set if you `FROTZ ME` (see [here|~src:GLOBALS-431]). There’s no way to turn it off, but in this game you never need to.
+
+attr:ONBIT: Set for glowing objects and permanently-illuminated rooms. Compare [attr:LIGHTBIT].
+
+attr:LIGHTBIT: This indicates objects which can be switched on and off. When on, they will also have [attr:ONBIT].
+	The only example in *Sorcerer* is the [~obj:BRASS-LANTERN].
+
+glob:LOAD-ALLOWED: The maximum weight you can carry. This decreases as you become tired; see [rtn:I-TIRED]. When you rest, it is reset to [glob:LOAD-MAX].
+
+glob:LOAD-MAX: The maximum weight you can carry at full strength. (Compare [glob:LOAD-ALLOWED].)
+
+glob:P-WON: Set if the parser successfully parsed a command. (As opposed to a blank line or an error.)
+	No relation to whether the *player* has won.
+
 attr:INSIDEBIT: Indicates indoors rooms, from which you cannot see the [~obj:SKY].
 
 
