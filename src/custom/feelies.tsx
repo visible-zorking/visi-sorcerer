@@ -165,7 +165,7 @@ export function WheelEntry({ entry }: { entry:InfoCell })
         <div className="WheelEntry">
             <div className="Name">{ entry.name }</div>
             <div className="InfoKey">{ keys }</div>
-            <div className="Image" />
+            <img className="Image" src="pic/pic-bloodworm.png" />
             <div className="Text">{ entry.text } <i>{ colorstr }</i>.</div>
         </div>
     );
