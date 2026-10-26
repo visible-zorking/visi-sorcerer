@@ -46,6 +46,22 @@ glob:WINNER: `WINNER` is the actor in the current command.
 glob:HERE: The location of the [glob:WINNER].
 
 
+rtn:GO: Set up the world at the start of the game. Start the timers. Set all those useful globals like [~glob:HERE] and [~glob:WINNER].
+	Most games print the banner here ([~rtn:V-VERSION]), but *Sorcerer* has a little fun with you first.
+	
+rtn:JIGS-UP: This routine handles the player’s demise, including your initial dream demise.
+	If the [~glob:WINNER] is protected by `GASPAR` (see [glob:RESURRECTION-ROOM]), the death is avoided – unless the second argument is set, which indicates that you died of starvation and immediately die again. A few locations are also too dangerous to be resurrected in.
+	As in *Enchanter*, there is no [~glob:SCORE] penalty for dying. Unlike *Enchanter*, you can be resurrected any number of times, as long as you remember to `GASPAR`.
+
+glob:RESURRECTION-ROOM: The last room in which you cast `GASPAR`. If you die, you will be resurrected here. Remember to `GASPAR` again before moving on!
+
+rtn:FINISH: This is called when the game is really, finally over. Display your score and offer the traditional `RESTORE`/`RESTART`/`QUIT` option.
+
+glob:SLEEPING: Set during your initial dream sequence.
+
+glob:RESURRECTING: This flag is set when `GASPAR` resurrects you, but only while you are being moved to [glob:RESURRECTION-ROOM]. Should you be resurrected in a dark room, the `RESURRECTING` flag prevents a grue from immediately devouring you. The flag is then cleared, so subsequent grue are your problem.
+
+
 attr:INSIDEBIT: Indicates indoors rooms, from which you cannot see the [~obj:SKY].
 
 
