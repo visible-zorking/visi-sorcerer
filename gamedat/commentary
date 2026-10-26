@@ -24,6 +24,31 @@ rtn:V-CHASTISE: This is the response if you type `LOOK OBJECT` instead of `LOOK 
 	Modern IF tools like Inform 7 have generally gone back to accepting `LOOK OBJECT` as a synonym. Honestly, I’m with Infocom on this one.
 
 
+OBJTREE-LEGEND: In this list, `Rooms` are rooms and `Items` are regular items. (Sometimes portable, sometimes not.)
+	`Scen` indicates scenery objects. These exist in multiple places; for example, the [~obj:ROAD] is visible in many locations.
+	`Glob` indicates a global object, which is *always* visible, or at least mentionable. For example, [~obj:GRUE] is global – not because grues are always present, but so you can always ask `WHAT IS A GRUE`.
+
+obj:LOCAL-GLOBALS: This is a container for scenery objects like [~obj:ROAD], which are visible from many locations in the game.
+
+src:GLOBALS-47: This refers to the word `ZZMGCK` in [~obj:LOCAL-GLOBALS], above.
+	Why is this synonym necessary? Not clear! Most Infocom games have it (or a variation), but some say “No, this synonym doesn’t need to exist” instead.
+	If you type `EXAMINE ZZMGCK`, the parser finds [~obj:LOCAL-GLOBALS]. But that object is nameless, so you get a garbage reply. Go on, try it.
+
+obj:PROTAGONIST: Yes, the player’s printed name is “protagonist”, although the game never says so.
+	Note that if you refer to `ME`, you get the [*obj:ME] global object, not the `PROTAGONIST`.
+
+obj:ME: A global object which is always in scope. Commands referring to `ME` hit this, rather than [*obj:PROTAGONIST], which is a stub that moves around the map.
+	Because of this, parser messages mostly refer to you as “you”, even though the [*obj:PROTAGONIST]’s printed name is “protagonist”.
+
+glob:WINNER: `WINNER` is the actor in the current command.
+	`WINNER` is usually [~obj:PROTAGONIST], but for a command like `TURTLE, GO EAST` it shifts to the named NPC.
+
+glob:HERE: The location of the [glob:WINNER].
+
+
+attr:INSIDEBIT: Indicates indoors rooms, from which you cannot see the [~obj:SKY].
+
+
 obj:DIAL: As the comment notes, the game uses the `DIAL` as a repository for all off-stage objects. (Consumed potions and scrolls, not-yet-found puzzle rewards, and so on.) Since the `DIAL` is not transparent, these objects are not visible in the [~obj:DIAL-ROOM]. They’re in the world tree, but not accessible to the player.
 	Why? No other game does this (as far as I’ve looked). [~rtn:MOBY-FIND] is a standard part of the Infocom parser and is used in the usual way. It’s true that *Sorcerer* has the `AIMFIZ` spell, which works on distant people – but so did *Enchanter*’s `ZIFMIA`, without any repository hack.
 	For now, this remains unexplained.
