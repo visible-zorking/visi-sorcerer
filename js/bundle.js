@@ -37561,7 +37561,7 @@ var bundle = (function (exports) {
 	function AboutPage() {
 	    let rctx = reactExports.useContext(ReactCtx);
 	    let zstate = rctx.zstate;
-	    let lastupdate = 'Oct 23, 2026';
+	    let lastupdate = 'Oct 25, 2026';
 	    let curroom = '???';
 	    let firstobj = '';
 	    let map = new Map();
