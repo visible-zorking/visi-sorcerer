@@ -134,6 +134,12 @@ export function FeeliesPage()
                     to certain puzzles.
                 </p>
                 <hr />
+                <div className="WheelFrame">
+                    <div className="WheelAnchor">
+                        <div className="Wheel" />
+                    </div>
+                </div>
+                <hr />
                 <dl className="InfoText">
                     { ells }
                 </dl>
