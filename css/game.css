@@ -23,7 +23,7 @@
 }
 
 
-.InfoKey {
+.InfoKeyRight {
     float: right;
 }
 
@@ -75,9 +75,8 @@
 .WheelFrame {
     position: relative;
     width: 100%;
-    height: 200px;
+    height: 450px;
     overflow: clip;
-    background-color: #FF0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -91,10 +90,39 @@
 
 .Wheel {
     position: absolute;
-    left: -400px;
+    left: -800px;
     top: 0px;
-    width: 800px;
-    height: 800px;
-    border-radius: 400px;
-    background-color: #F88;
+    width: 1600px;
+    height: 1600px;
+    border-radius: 800px;
+    background-color: #EEE;
+}
+
+.WheelEntry {
+    position: absolute;
+    width: 200px;
+    left: 700px;
+    top: 10px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.WheelEntry .Name {
+    font-family: "Libre Baskerville", serif;
+    font-weight: bold;
+}
+
+.WheelEntry .Text {
+    font-family: "Libre Baskerville", serif;
+    font-size: 12px;
+    text-align: center;
+}
+
+.WheelEntry .Image {
+    width: 180px;
+    height: 180px;
+    background-color: #888;
 }

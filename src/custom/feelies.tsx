@@ -1,24 +1,24 @@
 import React from 'react';
 
 import { ExtWebLink } from './about';
-import { infotater_text } from './info';
+import { infotater_text, InfoCell } from './info';
 
 export function FeeliesPage()
 {
-    let ells = infotater_text.map((obj) => {
-        let colorstr = obj.colors.join(' - ');
+    let ells = infotater_text.map((entry) => {
+        let colorstr = entry.colors.join(' - ');
         let index = 0;
-        let keys = obj.colors.map((wd) => {
+        let keys = entry.colors.map((wd) => {
             return (
                 <span key={ index++ } className={ 'KeyLetter Key_'+wd }>{ wd[0].toUpperCase() }</span>
             );
         });
         return (
-            <React.Fragment key={ obj.name }>
-                <div className="InfoKey">{ keys }</div>
-                <dt>{ obj.name }</dt>
+            <React.Fragment key={ entry.name }>
+                <div className="InfoKey InfoKeyRight">{ keys }</div>
+                <dt>{ entry.name }</dt>
                 <dd>
-                    { obj.text }{' '}
+                    { entry.text }{' '}
                     <i>{ colorstr }</i>.
                 </dd>
             </React.Fragment>
@@ -136,7 +136,9 @@ export function FeeliesPage()
                 <hr />
                 <div className="WheelFrame">
                     <div className="WheelAnchor">
-                        <div className="Wheel" />
+                        <div className="Wheel">
+                            <WheelEntry entry={ infotater_text[0] } />
+                        </div>
                     </div>
                 </div>
                 <hr />
@@ -144,6 +146,27 @@ export function FeeliesPage()
                     { ells }
                 </dl>
             </div>
+        </div>
+    );
+}
+
+export function WheelEntry({ entry }: { entry:InfoCell })
+{
+    let colorstr = entry.colors.join(' - ');
+
+    let index = 0;
+    let keys = entry.colors.map((wd) => {
+        return (
+            <span key={ index++ } className={ 'KeyLetter Key_'+wd }>{ wd[0].toUpperCase() }</span>
+        );
+    });
+    
+    return (
+        <div className="WheelEntry">
+            <div className="Name">{ entry.name }</div>
+            <div className="InfoKey">{ keys }</div>
+            <div className="Image" />
+            <div className="Text">{ entry.text } <i>{ colorstr }</i>.</div>
         </div>
     );
 }
