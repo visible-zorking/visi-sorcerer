@@ -85,6 +85,26 @@ glob:P-WON: Set if the parser successfully parsed a command. (As opposed to a bl
 attr:INSIDEBIT: Indicates indoors rooms, from which you cannot see the [~obj:SKY].
 
 
+TIMERS-LEGEND: A list of the timers running (or paused) in the timer table ([~glob:C-TABLE]). Positive numbers count down (while enabled) and call the named function after that many turns. Negative numbers are called every turn while the timer is enabled.
+	This list only grows as you play; timers can be added, started, and stopped, but not removed.
+
+glob:C-INTS: Indicates how much of the timer table ([*glob:C-TABLE]) is used. This counts down from `C-TABLELEN`, which is 180.
+
+glob:C-DEMONS: Indicates how much of the timer table is used for daemons.
+	The difference between daemons and timers is that timers run every turn; daemons run every *input*, even if no turn passes. But *Sorcerer* does not use daemons.
+
+glob:C-TABLE: The timer table. See the “Timers” tab for a current listing.
+
+
+rtn:I-WAKE-UP: The death that wakes you out of the dream sequence if you manage to avoid all the other deaths.
+
+### more...
+
+
+### magic block
+
+
+
 obj:DIAL: As the comment notes, the game uses the `DIAL` as a repository for all off-stage objects. (Consumed potions and scrolls, not-yet-found puzzle rewards, and so on.) Since the `DIAL` is not transparent, these objects are not visible in the [~obj:DIAL-ROOM]. They’re in the world tree, but not accessible to the player.
 	Why? No other game does this (as far as I’ve looked). [~rtn:MOBY-FIND] is a standard part of the Infocom parser and is used in the usual way. It’s true that *Sorcerer* has the `AIMFIZ` spell, which works on distant people – but so did *Enchanter*’s `ZIFMIA`, without any repository hack.
 	For now, this remains unexplained.
