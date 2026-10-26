@@ -101,6 +101,21 @@ rtn:I-WAKE-UP: The death that wakes you out of the dream sequence if you manage 
 ### more...
 
 
+attr:MUNGBIT: Indicates ruined objects and rooms.
+
+attr:ACTORBIT: Set for living beings, including the [~obj:ME] object.
+	Infocom's earlier games used `VICBIT` and `VILLAIN` flags for living beings. The difference was confusing so they eventually combined them into `ACTORBIT`.
+
+attr:SPELLBIT: Set for spell objects, naturally. (Compare [attr:SCROLLBIT].)
+
+attr:SCROLLBIT: Set for scrolls, naturally. (Compare [attr:SPELLBIT].)
+
+prop:COUNT: For spell objects, tells how many times you have the spell memorized.
+
+glob:FUMBLE-NUMBER: The maximum number of objects you can carry. Unlike in *Enchanter*, this is a hard limit, not probabilistic.
+	This starts at seven but decreases as you tire. See [rtn:I-TIRED].
+
+
 ### magic block
 
 
