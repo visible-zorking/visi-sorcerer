@@ -103,17 +103,19 @@
     position: absolute;
     width: 200px;
     left: 700px;
-    top: 10px;
     
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 10px;
+
+    pointer-events: none;
 }
 
 .WheelEntry .Name {
     font-family: "Libre Baskerville", serif;
     font-weight: bold;
+    padding-top: 10px;
 }
 
 .WheelEntry .Text {

@@ -156,7 +156,11 @@ export function WheelFrame()
 {
     let wheelref = useRefDiv();
 
+    let angle = 0;
+    
     let dragging = false;
+    let dragstartx = 0;
+    let anglestart = 0;
     
     let num = 0;
     let wlls: JSX.Element[] = [];
@@ -173,6 +177,8 @@ export function WheelFrame()
         if (wheelref.current) {
             wheelref.current.setPointerCapture(ev.pointerId);
             dragging = true;
+            dragstartx = ev.clientX;
+            anglestart = angle;
         }
     }
     
@@ -183,7 +189,10 @@ export function WheelFrame()
     function evhan_move(ev: React.PointerEvent<HTMLDivElement>) {
         if (dragging) {
             ev.preventDefault();
-            console.log('### move');
+            angle = anglestart + 0.1 * (ev.clientX - dragstartx);
+            if (wheelref.current) {
+                wheelref.current.style.transform = `rotate(${angle}deg)`;
+            }
         }
     }
     
