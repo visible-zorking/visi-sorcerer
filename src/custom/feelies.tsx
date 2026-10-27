@@ -155,6 +155,8 @@ export function InfotatorText()
 export function WheelFrame()
 {
     let wheelref = useRefDiv();
+
+    let dragging = false;
     
     let num = 0;
     let wlls: JSX.Element[] = [];
@@ -165,9 +167,28 @@ export function WheelFrame()
         );
         num++;
     }
+
+    function evhan_down(ev: React.PointerEvent<HTMLDivElement>) {
+        ev.preventDefault();
+        if (wheelref.current) {
+            wheelref.current.setPointerCapture(ev.pointerId);
+            dragging = true;
+        }
+    }
+    
+    function evhan_up(ev: React.PointerEvent<HTMLDivElement>) {
+        dragging = false;
+    }
+    
+    function evhan_move(ev: React.PointerEvent<HTMLDivElement>) {
+        if (dragging) {
+            ev.preventDefault();
+            console.log('### move');
+        }
+    }
     
     return (
-        <div className="WheelFrame">
+        <div className="WheelFrame" onPointerDown={ evhan_down } onPointerUp={ evhan_up } onPointerMove={ evhan_move }>
             <div className="WheelAnchor">
                 <div className="Wheel" ref={ wheelref }>
                     { wlls }
