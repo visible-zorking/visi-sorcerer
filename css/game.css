@@ -95,7 +95,11 @@
     width: 1600px;
     height: 1600px;
     border-radius: 800px;
-    background-color: #EEE;
+    background-color: #F8F0E0;
+}
+
+.DarkTheme .Wheel {
+    background-color: #543C12;
 }
 
 .WheelEntry {
