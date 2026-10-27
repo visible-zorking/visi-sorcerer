@@ -1,4 +1,5 @@
 import React from 'react';
+import { useRef } from 'react';
 
 import { ExtWebLink } from './about';
 import { infotater_text, InfoCell } from './info';
@@ -24,16 +25,6 @@ export function FeeliesPage()
             </React.Fragment>
         );
     });
-
-    let num = 0;
-    let wlls: JSX.Element[] = [];
-    while (num < 12) {
-        let entry = infotater_text[num % 12];
-        wlls.push(
-            <WheelEntry key={ num } angle={ num*30 } entry={ entry } />
-        );
-        num++;
-    }
     
     return (
         <div className="ScrollContent">
@@ -144,17 +135,36 @@ export function FeeliesPage()
                     to certain puzzles.
                 </p>
                 <hr />
-                <div className="WheelFrame">
-                    <div className="WheelAnchor">
-                        <div className="Wheel">
-                            { wlls }
-                        </div>
-                    </div>
-                </div>
+                <WheelFrame />
                 <hr />
                 <dl className="InfoText">
                     { ells }
                 </dl>
+            </div>
+        </div>
+    );
+}
+
+export function WheelFrame()
+{
+    let wheelref = useRefDiv();
+    
+    let num = 0;
+    let wlls: JSX.Element[] = [];
+    while (num < 12) {
+        let entry = infotater_text[num % 12];
+        wlls.push(
+            <WheelEntry key={ num } angle={ num*30 } entry={ entry } />
+        );
+        num++;
+    }
+    
+    return (
+        <div className="WheelFrame">
+            <div className="WheelAnchor">
+                <div className="Wheel" ref={ wheelref }>
+                    { wlls }
+                </div>
             </div>
         </div>
     );
@@ -182,3 +192,5 @@ export function WheelEntry({ entry, angle }: { entry:InfoCell, angle:number })
         </div>
     );
 }
+
+const useRefDiv = () => useRef<HTMLDivElement>(null);
