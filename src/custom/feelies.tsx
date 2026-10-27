@@ -153,7 +153,7 @@ export function InfotatorText()
 }
 
 const infotater_order = [ 0, 9, 11, 6, 10, 7, 2, 4, 1, 8, 5, 3 ];
-const wheel_radius = 800;
+const wheel_radius = 700;
 
 export function WheelFrame()
 {
