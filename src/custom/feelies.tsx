@@ -24,6 +24,16 @@ export function FeeliesPage()
             </React.Fragment>
         );
     });
+
+    let num = 0;
+    let wlls: JSX.Element[] = [];
+    while (num < 12) {
+        let entry = infotater_text[num % 12];
+        wlls.push(
+            <WheelEntry key={ num } angle={ num*30 } entry={ entry } />
+        );
+        num++;
+    }
     
     return (
         <div className="ScrollContent">
@@ -137,7 +147,7 @@ export function FeeliesPage()
                 <div className="WheelFrame">
                     <div className="WheelAnchor">
                         <div className="Wheel">
-                            <WheelEntry entry={ infotater_text[0] } />
+                            { wlls }
                         </div>
                     </div>
                 </div>
@@ -150,9 +160,11 @@ export function FeeliesPage()
     );
 }
 
-export function WheelEntry({ entry }: { entry:InfoCell })
+export function WheelEntry({ entry, angle }: { entry:InfoCell, angle:number })
 {
+    let filename = 'pic-'+entry.name.toLowerCase()+'.png';
     let colorstr = entry.colors.join(' - ');
+    let mtrans = { transform: `translate(0px, 800px) rotate(${angle}deg) translate(0px, -800px)` };
 
     let index = 0;
     let keys = entry.colors.map((wd) => {
@@ -162,10 +174,10 @@ export function WheelEntry({ entry }: { entry:InfoCell })
     });
     
     return (
-        <div className="WheelEntry">
+        <div className="WheelEntry" style={ mtrans }>
             <div className="Name">{ entry.name }</div>
             <div className="InfoKey">{ keys }</div>
-            <img className="Image" src="pic/pic-bloodworm.png" />
+            <img className="Image" src={ 'pic/'+filename } />
             <div className="Text">{ entry.text } <i>{ colorstr }</i>.</div>
         </div>
     );
