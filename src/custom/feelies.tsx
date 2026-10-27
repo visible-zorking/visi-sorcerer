@@ -152,6 +152,8 @@ export function InfotatorText()
     );
 }
 
+const infotater_order = [ 0, 9, 11, 6, 10, 7, 2, 4, 1, 8, 5, 3 ];
+
 export function WheelFrame()
 {
     let wheelref = useRefDiv();
@@ -165,7 +167,7 @@ export function WheelFrame()
     let num = 0;
     let wlls: JSX.Element[] = [];
     while (num < 12) {
-        let entry = infotater_text[num % 12];
+        let entry = infotater_text[infotater_order[num % 12]];
         wlls.push(
             <WheelEntry key={ num } angle={ num*30 } entry={ entry } />
         );
