@@ -115,6 +115,12 @@ export function FeeliesPage()
                     to certain puzzles.
                 </p>
                 <hr />
+                <p className="WheelBlurb">
+                    The majesty of a fully-functional Infotater is hard
+                    to convey, but you can drag to rotate this simulation.
+                    Or, if that&#x2019;s too much work, read the full text
+                    below.
+                </p>
                 <WheelFrame />
                 <hr />
                 <InfotatorText />

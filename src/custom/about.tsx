@@ -203,6 +203,10 @@ export function AboutPage()
                     {' '}and my own collection.
                     See also the{' '}
                     <ExtWebLink url={ 'https://archive.org/details/Infocom_Sorcerer' } text={ 'Internet Archive' } />.
+                    The Infotater monster images are from this{' '}
+                    <ExtWebLink url={ 'https://archive.org/details/code-wheels' } text={ 'Code Wheels compendium' } />
+                    {' '}archived by{' '}
+                    <ExtWebLink url={ 'https://archive.org/details/@manualsdb' } text={ 'manualsdb' } />.
                 </p>
                 <p>
                     <i>Sorcerer</i> itself was originally written by Steve Meretzky.
