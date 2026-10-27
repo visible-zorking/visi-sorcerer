@@ -6,26 +6,6 @@ import { infotater_text, InfoCell } from './info';
 
 export function FeeliesPage()
 {
-    let ells = infotater_text.map((entry) => {
-        let colorstr = entry.colors.join(' - ');
-        let index = 0;
-        let keys = entry.colors.map((wd) => {
-            return (
-                <span key={ index++ } className={ 'KeyLetter Key_'+wd }>{ wd[0].toUpperCase() }</span>
-            );
-        });
-        return (
-            <React.Fragment key={ entry.name }>
-                <div className="InfoKey InfoKeyRight">{ keys }</div>
-                <dt>{ entry.name }</dt>
-                <dd>
-                    { entry.text }{' '}
-                    <i>{ colorstr }</i>.
-                </dd>
-            </React.Fragment>
-        );
-    });
-    
     return (
         <div className="ScrollContent">
             <div className="FeeliesPage">
@@ -137,11 +117,38 @@ export function FeeliesPage()
                 <hr />
                 <WheelFrame />
                 <hr />
-                <dl className="InfoText">
-                    { ells }
-                </dl>
+                <InfotatorText />
             </div>
         </div>
+    );
+}
+
+export function InfotatorText()
+{
+    let ells = infotater_text.map((entry) => {
+        let colorstr = entry.colors.join(' - ');
+        let index = 0;
+        let keys = entry.colors.map((wd) => {
+            return (
+                <span key={ index++ } className={ 'KeyLetter Key_'+wd }>{ wd[0].toUpperCase() }</span>
+            );
+        });
+        return (
+            <React.Fragment key={ entry.name }>
+                <div className="InfoKey InfoKeyRight">{ keys }</div>
+                <dt>{ entry.name }</dt>
+                <dd>
+                    { entry.text }{' '}
+                    <i>{ colorstr }</i>.
+                </dd>
+            </React.Fragment>
+        );
+    });
+    
+    return (
+        <dl className="InfoText">
+            { ells }
+        </dl>
     );
 }
 
