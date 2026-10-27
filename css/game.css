@@ -23,6 +23,11 @@
 }
 
 
+.WheelBlurb {
+    font-style: italic;
+    text-align: center;
+}
+
 .InfoKeyRight {
     float: right;
 }
