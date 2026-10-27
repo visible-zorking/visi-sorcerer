@@ -153,6 +153,7 @@ export function InfotatorText()
 }
 
 const infotater_order = [ 0, 9, 11, 6, 10, 7, 2, 4, 1, 8, 5, 3 ];
+const wheel_radius = 800;
 
 export function WheelFrame()
 {
@@ -213,7 +214,7 @@ export function WheelEntry({ entry, angle }: { entry:InfoCell, angle:number })
 {
     let filename = 'pic-'+entry.name.toLowerCase()+'.png';
     let colorstr = entry.colors.join(' - ');
-    let mtrans = { transform: `translate(0px, 800px) rotate(${angle}deg) translate(0px, -800px)` };
+    let mtrans = { transform: `translate(0px, ${wheel_radius}px) rotate(${angle}deg) translate(0px, -${wheel_radius}px)` };
 
     let index = 0;
     let keys = entry.colors.map((wd) => {
@@ -226,8 +227,8 @@ export function WheelEntry({ entry, angle }: { entry:InfoCell, angle:number })
         <div className="WheelEntry" style={ mtrans }>
             <div className="Name">{ entry.name }</div>
             <div className="InfoKey">{ keys }</div>
-            <img className="Image" src={ 'pic/'+filename } />
             <div className="Text">{ entry.text } <i>{ colorstr }</i>.</div>
+            <img className="Image" src={ 'pic/'+filename } />
         </div>
     );
 }
