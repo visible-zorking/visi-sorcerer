@@ -104,7 +104,7 @@ rtn:I-WAKE-UP: The death that wakes you out of the dream sequence if you manage 
 attr:MUNGBIT: Indicates ruined objects and rooms.
 
 attr:ACTORBIT: Set for living beings, including the [~obj:ME] object.
-	Infocom's earlier games used `VICBIT` and `VILLAIN` flags for living beings. The difference was confusing so they eventually combined them into `ACTORBIT`.
+	Infocom’s earlier games used `VICBIT` and `VILLAIN` flags for living beings. The difference was confusing so they eventually combined them into `ACTORBIT`.
 
 attr:SPELLBIT: Set for spell objects, naturally. (Compare [attr:SCROLLBIT].)
 
@@ -116,8 +116,20 @@ glob:FUMBLE-NUMBER: The maximum number of objects you can carry. Unlike in *Ench
 	This starts at seven but decreases as you tire. See [rtn:I-TIRED].
 
 
-### magic block
+obj:GNUSTO-SPELL: In *Enchanter* these were called `WRITE-MAGIC-SPELL`, `LIGHT-SPELL`, etc. Here they’re renamed to match the magic words. The developers must have found that more natural, as we do today.
 
+glob:REAL-SPELL-MAX: The maximum number of spells you can memorize at once (ignoring `GNUSTO`/`FROTZ`/`REZROV`) when fully rested. This starts at four, but increases by one every time you [sleep|rtn:V-SLEEP]. (Compare [glob:SPELL-MAX].)
+
+glob:SPELL-MAX: The number of spells you can currently keep memorized (ignoring `GNUSTO`/`FROTZ`/`REZROV`). When fully rested, this is the same as [glob:REAL-SPELL-MAX], but it decreases as you tire. (See [rtn:I-TIRED].)
+
+glob:SPELL-ROOM: The number of additional spells you can memorize, beyond the ones you already know.
+	This is initially defined as 3, which is wrong; it should be 4 (same same as [glob:SPELL-MAX]). But it doesn’t matter during the dream sequence, and it is fixed (by [~rtn:FORGET-ALL]) when you wake up.
+	`SPELL-ROOM` is maintained in parallel with [glob:SPELL-MAX] and your spell list. Handling it this way is redundant. It sets my teeth on edge but I’m not aware of any bugs in the logic.
+
+rtn:FORGET-SPELL: Randomly forget one spell, but *not* the spell passed as an argument. (If you learn a spell when [glob:SPELL-ROOM] is zero, you randomly forget a *different* spell. Unless they’re all the same.)
+	Uses [glob:FORGET-TBL] as temporary storage.
+
+glob:FORGET-TBL: Temporary storage used by [rtn:FORGET-SPELL]. To forget a random spell, the game must build a list of your memorized spells including duplicates.
 
 
 obj:DIAL: As the comment notes, the game uses the `DIAL` as a repository for all off-stage objects. (Consumed potions and scrolls, not-yet-found puzzle rewards, and so on.) Since the `DIAL` is not transparent, these objects are not visible in the [~obj:DIAL-ROOM]. They’re in the world tree, but not accessible to the player.
