@@ -98,7 +98,16 @@ glob:C-TABLE: The timer table. See the “Timers” tab for a current listing.
 
 rtn:I-WAKE-UP: The death that wakes you out of the dream sequence if you manage to avoid all the other deaths.
 
-### more...
+rtn:I-TIRED: The sleepiness timer. You normally get 80 turns of full alertness, followed by 72 of increasing exhaustion before you collapse (when [glob:AWAKE] exceeds 8).
+	As you get more tired, your weight limit ([~glob:LOAD-ALLOWED]), item-limit ([~glob:FUMBLE-NUMBER]) and spell limit ([~glob:SPELL-MAX]) decrease.
+
+
+rtn:V-SLEEP: This handles the effects of sleeping. (Both the `SLEEP` verb and [collapsing from exhaustion|rtn:I-TIRED].) The optional `TOLD?` argument just indicates whether the game has already told you “the bed is comfortable”.
+	Sleeping advances time by 50 turns, and has many beneficial effects. [glob:REAL-SPELL-MAX] increases by one; the weariness penalties to [glob:LOAD-ALLOWED] and [glob:FUMBLE-NUMBER] are reset. On the down side, you forget all your spells, and sleeping in a dangerous area can be fatal.
+
+glob:AWAKE: How tired you are. -1 means fully awake. After 80 turns, the [rtn:I-TIRED] timer increases `AWAKE` periodically. When it exceeds 8, you collapse.
+
+glob:DREAMS: A table of prosaic dreams. The same ones as in *Enchanter*, in fact (aside from Krill).
 
 
 attr:MUNGBIT: Indicates ruined objects and rooms.
@@ -131,6 +140,10 @@ rtn:FORGET-SPELL: Randomly forget one spell, but *not* the spell passed as an ar
 
 glob:FORGET-TBL: Temporary storage used by [rtn:FORGET-SPELL]. To forget a random spell, the game must build a list of your memorized spells including duplicates.
 
+
+obj:CHAMBER-OF-LIVING-DEATH: Death isn’t much of a punishment when you know a resurrection spell. These chambers allow Belboz to condemn you to eternal *game over*.
+
+obj:HALL-OF-ETERNAL-PAIN: Death isn’t much of a punishment when you know a resurrection spell. These chambers allow Belboz to condemn you to eternal *game over*.
 
 obj:DIAL: As the comment notes, the game uses the `DIAL` as a repository for all off-stage objects. (Consumed potions and scrolls, not-yet-found puzzle rewards, and so on.) Since the `DIAL` is not transparent, these objects are not visible in the [~obj:DIAL-ROOM]. They’re in the world tree, but not accessible to the player.
 	Why? No other game does this (as far as I’ve looked). [~rtn:MOBY-FIND] is a standard part of the Infocom parser and is used in the usual way. It’s true that *Sorcerer* has the `AIMFIZ` spell, which works on distant people – but so did *Enchanter*’s `ZIFMIA`, without any repository hack.
