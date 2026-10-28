@@ -140,6 +140,8 @@ rtn:FORGET-SPELL: Randomly forget one spell, but *not* the spell passed as an ar
 
 glob:FORGET-TBL: Temporary storage used by [rtn:FORGET-SPELL]. To forget a random spell, the game must build a list of your memorized spells including duplicates.
 
+rtn:V-SWANZO: Many spell routines call this one to print a default “nothing happens” message.
+
 
 obj:CHAMBER-OF-LIVING-DEATH: Death isn’t much of a punishment when you know a resurrection spell. These chambers allow Belboz to condemn you to eternal *game over*.
 
