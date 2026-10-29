@@ -211,6 +211,7 @@ export function WheelFrame()
                 <div className="Wheel" ref={ wheelref }>
                     { wlls }
                 </div>
+                <img className="WheelOverlay" src="pic/wheel-overlay.png" />
             </div>
         </div>
     );

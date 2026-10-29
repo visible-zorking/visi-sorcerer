@@ -93,6 +93,15 @@
     height: 2px;
 }
 
+.WheelOverlay {
+    position: absolute;
+    left: -700px;
+    top: 0px;
+    width: 1400px;
+    height: 700px;
+    pointer-events: none;
+}
+
 .Wheel {
     position: absolute;
     left: -700px;
