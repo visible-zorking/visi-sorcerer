@@ -37561,7 +37561,7 @@ var bundle = (function (exports) {
 	function AboutPage() {
 	    let rctx = reactExports.useContext(ReactCtx);
 	    let zstate = rctx.zstate;
-	    let lastupdate = 'Oct 26, 2026';
+	    let lastupdate = 'Oct 29, 2026';
 	    let curroom = '???';
 	    let firstobj = '';
 	    let map = new Map();
@@ -37639,9 +37639,10 @@ var bundle = (function (exports) {
 	}
 	const infotater_order = [0, 9, 11, 6, 10, 7, 2, 4, 1, 8, 5, 3];
 	const wheel_radius = 700;
+	// This is not React-clean, but whatever.
+	let angle = 0;
 	function WheelFrame() {
 	    let wheelref = useRefDiv$1();
-	    let angle = 0;
 	    let dragging = false;
 	    let dragstartx = 0;
 	    let anglestart = 0;
@@ -37673,7 +37674,8 @@ var bundle = (function (exports) {
 	            }
 	        }
 	    }
-	    return (jsxRuntimeExports.jsx("div", { className: "WheelFrame", onPointerDown: evhan_down, onPointerUp: evhan_up, onPointerMove: evhan_move, children: jsxRuntimeExports.jsx("div", { className: "WheelAnchor", children: jsxRuntimeExports.jsx("div", { className: "Wheel", ref: wheelref, children: wlls }) }) }));
+	    const inittransform = { transform: `rotate(${angle}deg)` };
+	    return (jsxRuntimeExports.jsx("div", { className: "WheelFrame", onPointerDown: evhan_down, onPointerUp: evhan_up, onPointerMove: evhan_move, children: jsxRuntimeExports.jsxs("div", { className: "WheelAnchor", children: [jsxRuntimeExports.jsx("div", { className: "Wheel", style: inittransform, ref: wheelref, children: wlls }), jsxRuntimeExports.jsx("img", { className: "WheelOverlay", src: "pic/wheel-overlay.png" })] }) }));
 	}
 	function WheelEntry({ entry, angle }) {
 	    let filename = 'pic-' + entry.name.toLowerCase() + '.png';
