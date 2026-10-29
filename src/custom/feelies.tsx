@@ -181,7 +181,7 @@ export function WheelFrame()
         num++;
     }
 
-    function evhan_down(ev: React.PointerEvent<HTMLDivElement>) {
+    function evhan_down(ev: PointerEv) {
         ev.preventDefault();
         if (wheelref.current) {
             wheelref.current.setPointerCapture(ev.pointerId);
@@ -191,11 +191,11 @@ export function WheelFrame()
         }
     }
     
-    function evhan_up(ev: React.PointerEvent<HTMLDivElement>) {
+    function evhan_up(ev: PointerEv) {
         dragging = false;
     }
     
-    function evhan_move(ev: React.PointerEvent<HTMLDivElement>) {
+    function evhan_move(ev: PointerEv) {
         if (dragging) {
             ev.preventDefault();
             angle = anglestart + 0.1 * (ev.clientX - dragstartx);
@@ -243,3 +243,4 @@ export function WheelEntry({ entry, angle }: { entry:InfoCell, angle:number })
 }
 
 const useRefDiv = () => useRef<HTMLDivElement>(null);
+type PointerEv = React.PointerEvent<HTMLDivElement>;
