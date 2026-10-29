@@ -161,12 +161,12 @@ export function InfotatorText()
 const infotater_order = [ 0, 9, 11, 6, 10, 7, 2, 4, 1, 8, 5, 3 ];
 const wheel_radius = 700;
 
+let angle = 0;
+
 export function WheelFrame()
 {
     let wheelref = useRefDiv();
 
-    let angle = 0;
-    
     let dragging = false;
     let dragstartx = 0;
     let anglestart = 0;
@@ -205,10 +205,12 @@ export function WheelFrame()
         }
     }
     
+    const inittransform = { transform: `rotate(${angle}deg)` };
+
     return (
         <div className="WheelFrame" onPointerDown={ evhan_down } onPointerUp={ evhan_up } onPointerMove={ evhan_move }>
             <div className="WheelAnchor">
-                <div className="Wheel" ref={ wheelref }>
+                <div className="Wheel" style={ inittransform } ref={ wheelref }>
                     { wlls }
                 </div>
                 <img className="WheelOverlay" src="pic/wheel-overlay.png" />
