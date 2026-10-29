@@ -96,7 +96,7 @@ glob:C-DEMONS: Indicates how much of the timer table is used for daemons.
 glob:C-TABLE: The timer table. See the “Timers” tab for a current listing.
 
 
-rtn:I-WAKE-UP: The death that wakes you out of the dream sequence if you manage to avoid all the other deaths.
+rtn:I-WAKE-UP: Timer for the death that wakes you out of the dream sequence if you manage to avoid all the other deaths.
 
 rtn:I-TIRED: The sleepiness timer. You normally get 80 turns of full alertness, followed by 72 of increasing exhaustion before you collapse (when [glob:AWAKE] exceeds 8).
 	As you get more tired, your weight limit ([~glob:LOAD-ALLOWED]), item-limit ([~glob:FUMBLE-NUMBER]) and spell limit ([~glob:SPELL-MAX]) decrease.
