@@ -28,6 +28,23 @@
     text-align: center;
 }
 
+.WheelButtonRow {
+    display: flex;
+    justify-content: space-between;
+}
+
+button.WheelButton {
+    font-weight: bold;
+    background: #F4F4F0;
+    border: 1px solid #888;
+    border-radius: 4px;
+    margin: 0px 2px;
+}
+.DarkTheme button.WheelButton {
+    background: #333;
+    color: #DDD;
+}
+
 .InfoKeyRight {
     float: right;
 }

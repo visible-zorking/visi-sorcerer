@@ -209,14 +209,20 @@ export function WheelFrame()
     const inittransform = { transform: `rotate(${angle}deg)` };
 
     return (
-        <div className="WheelFrame" onPointerDown={ evhan_down } onPointerUp={ evhan_up } onPointerMove={ evhan_move }>
-            <div className="WheelAnchor">
-                <div className="Wheel" style={ inittransform } ref={ wheelref }>
-                    { wlls }
-                </div>
-                <img className="WheelOverlay" src="pic/wheel-overlay.png" />
+        <>
+            <div className="WheelButtonRow">
+                <button className="WheelButton">&#x2190;</button>
+                <button className="WheelButton">&#x2192;</button>
             </div>
-        </div>
+            <div className="WheelFrame" onPointerDown={ evhan_down } onPointerUp={ evhan_up } onPointerMove={ evhan_move }>
+                <div className="WheelAnchor">
+                    <div className="Wheel" style={ inittransform } ref={ wheelref }>
+                        { wlls }
+                    </div>
+                    <img className="WheelOverlay" src="pic/wheel-overlay.png" />
+                </div>
+            </div>
+        </>
     );
 }
 
