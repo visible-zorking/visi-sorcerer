@@ -117,9 +117,9 @@ export function FeeliesPage()
                 <hr />
                 <p className="WheelBlurb">
                     The majesty of a fully-functional Infotater is hard
-                    to convey, but you can drag to rotate this simulation.
-                    Or, if that&#x2019;s too much work, read the full text
-                    below.
+                    to convey, but you can use the buttons or click-and-drag
+                    to rotate this simulation. Or, if that&#x2019;s too much
+                    work, read the full text below.
                 </p>
                 <WheelFrame />
                 <hr />
@@ -205,14 +205,21 @@ export function WheelFrame()
             }
         }
     }
+
+    function evhan_rotate(delta: number) {
+        angle += delta;
+        if (wheelref.current) {
+            wheelref.current.style.transform = `rotate(${angle}deg)`;
+        }
+    }
     
     const inittransform = { transform: `rotate(${angle}deg)` };
 
     return (
         <>
             <div className="WheelButtonRow">
-                <button className="WheelButton">&#x2190;</button>
-                <button className="WheelButton">&#x2192;</button>
+                <button className="WheelButton" onClick={ (ev) => evhan_rotate(-30) }>&#x2190;</button>
+                <button className="WheelButton" onClick={ (ev) => evhan_rotate(30) }>&#x2192;</button>
             </div>
             <div className="WheelFrame" onPointerDown={ evhan_down } onPointerUp={ evhan_up } onPointerMove={ evhan_move }>
                 <div className="WheelAnchor">
