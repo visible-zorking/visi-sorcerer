@@ -201,7 +201,7 @@ export function WheelFrame()
     function evhan_move(ev: PointerEv) {
         if (dragging) {
             ev.preventDefault();
-            angle = anglestart + 0.1 * (ev.clientX - dragstartx);
+            angle = anglestart + 0.12 * (ev.clientX - dragstartx);
             if (wheelref.current) {
                 wheelref.current.style.transform = `rotate(${angle}deg)`;
             }

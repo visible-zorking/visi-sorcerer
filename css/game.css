@@ -136,7 +136,7 @@ button.WheelButton {
     width: 1400px;
     height: 1400px;
 
-    transition: transform 0.3s;
+    transition: transform 0.33s;
 }
 
 .DarkTheme .Wheel {
