@@ -163,10 +163,12 @@ const wheel_radius = 700;
 
 // This is not React-clean, but whatever.
 let angle = 0;
+let angle2 = 0;
 
 export function WheelFrame()
 {
     let wheelref = useRefDiv();
+    let wheel2ref = useRefDiv();
 
     let dragging = false;
     let dragstartx = 0;
@@ -207,13 +209,14 @@ export function WheelFrame()
     }
 
     function evhan_rotate(delta: number) {
-        angle += delta;
-        if (wheelref.current) {
-            wheelref.current.style.transform = `rotate(${angle}deg)`;
+        angle2 += delta;
+        if (wheel2ref.current) {
+            wheel2ref.current.style.transform = `rotate(${angle2}deg)`;
         }
     }
     
     const inittransform = { transform: `rotate(${angle}deg)` };
+    const inittransform2 = { transform: `rotate(${angle2}deg)` };
 
     return (
         <>
@@ -224,7 +227,9 @@ export function WheelFrame()
             <div className="WheelFrame" onPointerDown={ evhan_down } onPointerUp={ evhan_up } onPointerMove={ evhan_move }>
                 <div className="WheelAnchor">
                     <div className="Wheel" style={ inittransform } ref={ wheelref }>
-                        { wlls }
+                        <div className="Wheel2" style={ inittransform2 } ref={ wheel2ref }>
+                            { wlls }
+                        </div>
                     </div>
                     <img className="WheelOverlay" src="pic/wheel-overlay.png" />
                 </div>

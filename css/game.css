@@ -129,6 +129,16 @@ button.WheelButton {
     background-color: #F8F0E0;
 }
 
+.Wheel2 {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 1400px;
+    height: 1400px;
+
+    transition: transform 0.3s;
+}
+
 .DarkTheme .Wheel {
     background-color: #543C12;
 }
