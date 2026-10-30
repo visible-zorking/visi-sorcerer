@@ -25,15 +25,15 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="true"
-     inkscape:zoom="2.8284271"
-     inkscape:cx="1351.2811"
-     inkscape:cy="926.30988"
+     inkscape:zoom="1"
+     inkscape:cx="1283"
+     inkscape:cy="964"
      inkscape:window-width="2240"
      inkscape:window-height="1220"
      inkscape:window-x="139"
      inkscape:window-y="125"
      inkscape:window-maximized="0"
-     inkscape:current-layer="connlayer"
+     inkscape:current-layer="roomlayer"
      showguides="false">
     <inkscape:grid
        id="grid1"
@@ -431,7 +431,7 @@
        sodipodi:nodetypes="ccc" />
     <path
        style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:stroke fill markers"
-       d="m 328.08335,253.99999 2.64581,-2.64582 c 7.9375,-7.9375 15.875,-2.64583 34.39583,-2.64585"
+       d="m 328.08335,253.99999 2.64581,-2.64582 c 7.9375,-7.9375 15.87499,3e-5 34.39582,1e-5"
        id="path130"
        sodipodi:nodetypes="ccc" />
     <path
@@ -872,7 +872,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect110"
+       id="r-coal-bin-room"
        width="21.166666"
        height="15.875001"
        x="264.58331"
@@ -880,7 +880,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect111"
+       id="r-top-of-chute"
        width="21.166666"
        height="15.875001"
        x="277.81247"
@@ -888,7 +888,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect112"
+       id="r-dial-room"
        width="21.166666"
        height="15.875001"
        x="296.33331"
@@ -896,7 +896,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect113"
+       id="r-shaft-bottom"
        width="21.166666"
        height="15.875001"
        x="328.08331"
@@ -904,7 +904,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect114"
+       id="r-shaft-top"
        width="21.166666"
        height="15.875001"
        x="341.31247"
@@ -912,7 +912,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect115"
+       id="r-coal-mine-2"
        width="21.166666"
        height="15.875001"
        x="362.47913"
@@ -920,7 +920,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect116"
+       id="r-coal-mine-1"
        width="21.166666"
        height="15.875001"
        x="309.56247"
@@ -928,7 +928,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect117"
+       id="r-coal-mine-3"
        width="21.166666"
        height="15.875001"
        x="333.37497"
@@ -936,7 +936,7 @@
        ry="2.6458292"
        style="display:inline;fill:#f8f0e8;stroke:#000000;stroke-width:0.7" />
     <rect
-       id="rect118"
+       id="r-slanted-room"
        width="21.166666"
        height="15.875001"
        x="251.35416"
