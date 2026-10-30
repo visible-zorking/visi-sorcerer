@@ -25,15 +25,15 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="true"
-     inkscape:zoom="1"
-     inkscape:cx="680"
-     inkscape:cy="1038"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="1026.719"
+     inkscape:cy="499.92449"
      inkscape:window-width="2240"
      inkscape:window-height="1220"
-     inkscape:window-x="141"
+     inkscape:window-x="140"
      inkscape:window-y="125"
      inkscape:window-maximized="0"
-     inkscape:current-layer="labellayer"
+     inkscape:current-layer="connlayer"
      showguides="false">
     <inkscape:grid
        id="grid1"
@@ -341,6 +341,27 @@
        style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:stroke fill markers"
        d="m 129.64583,198.43751 v 13.22917"
        id="path51" />
+    <rect
+       style="display:inline;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.05833;stroke-linejoin:round;-inkscape-stroke:none;paint-order:stroke fill markers"
+       id="toggle-rainbow-flag-1-7"
+       width="1.5874993"
+       height="3.1749949"
+       x="-178.06458"
+       y="-266.17084"
+       transform="scale(-1)" />
+    <rect
+       style="display:inline;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.05833;stroke-linejoin:round;-inkscape-stroke:none;paint-order:stroke fill markers"
+       id="toggle-rainbow-flag-1-7-3"
+       width="1.5874993"
+       height="3.1749949"
+       x="-380.47083"
+       y="-181.50417"
+       transform="scale(-1)" />
+    <path
+       style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:stroke fill markers"
+       d="m 312.20833,55.562502 v 2.645833 c -10e-6,7.937502 -87.31251,52.916675 -87.31251,60.854175 l 0,2.64583"
+       id="path108"
+       sodipodi:nodetypes="cccc" />
   </g>
   <g
      inkscape:label="Rooms"
