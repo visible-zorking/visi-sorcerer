@@ -19,7 +19,7 @@ import { FeeliesPage } from './feelies';
 const tab_list = [
     [ 'activity', 'Activity' ],
     [ 'objtree', 'World' ],
-    //[ 'map', 'Map' ],
+    [ 'map', 'Map' ],
     [ 'globals', 'State' ],
     [ 'timers', 'Timers' ],
     [ 'grammar', 'Grammar' ],
@@ -31,9 +31,6 @@ const tab_list = [
 export function TabbedPane()
 {
     let rctx = useContext(ReactCtx);
-
-    const mobiles = [
-    ];
 
     let ells = tab_list.map(([key, label]) => {
         let cla = 'TabItem';
@@ -71,11 +68,9 @@ export function TabbedPane()
     case 'activity':
         tabcontent = <CallActivity />;
         break;
-    /*
     case 'map':
-        tabcontent = <GameMap mobiles={ mobiles } />;
+        tabcontent = <GameMap />;
         break;
-    */
     case 'globals':
         tabcontent = <GlobalState />;
         break;
