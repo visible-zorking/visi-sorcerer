@@ -97,7 +97,7 @@ button.WheelButton {
 .WheelFrame {
     position: relative;
     width: 100%;
-    height: 420px;
+    height: 440px;
     overflow: clip;
     display: flex;
     flex-direction: column;
