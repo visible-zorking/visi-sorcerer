@@ -11,8 +11,7 @@ import { gamedat_ids, gamedat_distances, gamedat_object_treesort } from '../visi
 export function contains_label(obj: ObjectData) : string
 {
     if (!obj.isroom) {
-        // ...or other NPCs
-        if (obj.onum == gamedat_ids.PROTAGONIST)
+        if (obj.onum == gamedat_ids.PROTAGONIST || obj.onum == gamedat_ids.HAWKER)
             return 'carries';
         else
             return 'contains'
