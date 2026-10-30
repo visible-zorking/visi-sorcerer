@@ -30,6 +30,7 @@ function gamedat_ids_specific(gamedat_ids)
     gamedat_ids.GLOBAL_OBJECTS = gamedat_object_names.get('GLOBAL-OBJECTS').onum;
     gamedat_ids.LOCAL_GLOBALS = gamedat_object_names.get('LOCAL-GLOBALS').onum;
     gamedat_ids.PROTAGONIST = gamedat_object_names.get('PROTAGONIST').onum;
+    gamedat_ids.HAWKER = gamedat_object_names.get('HAWKER').onum;
     gamedat_ids.STARTROOM = gamedat_object_names.get('TWISTED-FOREST').onum;
     gamedat_ids.PSEUDO_OBJECT = gamedat_object_names.get('PSEUDO-OBJECT').onum;
 
