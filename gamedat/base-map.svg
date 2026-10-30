@@ -24,16 +24,16 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     showgrid="true"
-     inkscape:zoom="1"
-     inkscape:cx="1152.5"
-     inkscape:cy="508"
+     showgrid="false"
+     inkscape:zoom="4"
+     inkscape:cx="1688.625"
+     inkscape:cy="514"
      inkscape:window-width="2240"
      inkscape:window-height="1220"
      inkscape:window-x="137"
      inkscape:window-y="34"
      inkscape:window-maximized="0"
-     inkscape:current-layer="roomlayer"
+     inkscape:current-layer="layer1"
      showguides="false">
     <inkscape:grid
        id="grid1"
@@ -48,7 +48,7 @@
        opacity="0.14902"
        empspacing="5"
        enabled="true"
-       visible="true" />
+       visible="false" />
   </sodipodi:namedview>
   <style
      id="style1">svg.DarkTheme { filter: invert(90%) hue-rotate(180deg); }
@@ -611,39 +611,38 @@
      inkscape:groupmode="layer"
      id="layer1"
      inkscape:label="Front-Decor"
-     style="display:inline"
-     sodipodi:insensitive="true">
+     style="display:inline">
     <g
        id="g38"
        clip-path="url(#clipPath41)"
        transform="translate(0,26.458334)">
       <rect
-         style="fill:#cffaff;fill-opacity:1;stroke:none;stroke-width:0.529167;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         style="fill:#a3f6ff;fill-opacity:0.2417154;stroke:none;stroke-width:0.529167;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
          id="rect4"
          width="21.166666"
          height="21.166668"
          x="449.79163"
          y="95.250008" />
-      <path
-         style="font-variation-settings:normal;opacity:1;fill:#95f4ff;fill-opacity:0.473881;stroke:#6fbdf1;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke"
-         d="m 448.46872,97.895837 h 23.8125"
-         id="path20" />
       <rect
-         style="fill:#95f4ff;fill-opacity:0.473881;stroke:#6fbdf1;stroke-width:0.529167;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+         style="fill:#a3f6ff;fill-opacity:0.2417154;stroke:#a1d1f1;stroke-width:0.529167;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
          id="rect1"
          width="15.874999"
          height="15.875001"
          x="452.43747"
          y="97.895844" />
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:#95f4ff;fill-opacity:0.473881;stroke:#6fbdf1;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke"
+         d="m 448.46872,97.895837 h 23.8125"
+         id="path20" />
       <rect
-         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:#95f4ff;fill-opacity:0.473881;stroke:#6fbdf1;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:#a3f6ff;fill-opacity:0.2417154;stroke:#a1d1f1;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="rect2"
          width="10.583333"
          height="10.583334"
          x="456.14163"
          y="101.07084" />
       <rect
-         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:#95f4ff;fill-opacity:0.473881;stroke:#6fbdf1;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:#a3f6ff;fill-opacity:0.2417154;stroke:#a1d1f1;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="rect3"
          width="5.2916665"
          height="5.291667"
