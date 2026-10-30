@@ -155,6 +155,9 @@ glob:VEZZAS: A table of future visions.
 	This table is dynamic; every time you experience an event, its entry is deleted. By the time you reach the endgame, only the last two visions (which refer to *Spellbreaker*) remain available. 
 
 
+src:PARK-30: 1980s culture footnote: *Gorky Park* was the title of a well-known novel and movie.
+
+
 rtn:MAZE-TO-TABLE: This routine shifts objects from [~obj:GLASS-MAZE] to the [glob:MAZE-TABLE] array when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
 
 rtn:TABLE-TO-MAZE: This routine shifts objects from the [glob:MAZE-TABLE] array to [~obj:GLASS-MAZE] when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
