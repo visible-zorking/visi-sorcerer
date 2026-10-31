@@ -1,10 +1,19 @@
 import { unpack_address } from '../visi/gametypes';
 import { GnustoEngine, ZStatePlus } from '../visi/zstate';
 import { gamedat_routine_names, gamedat_global_names, gamedat_string_map } from '../visi/gamedat';
-import { ExtraToggle } from '../visi/map';
+import { ExtraToggle, ScrollCenterInfo } from '../visi/map';
 
 export function show_commentary_hook(topic: string, engine: GnustoEngine): string|null
 {
+    return null;
+}
+
+export function scroll_center(zstate:ZStatePlus, locname:string): ScrollCenterInfo
+{
+    if (zstate.globals[0] == 255) {  // HERE == GLASS-MAZE
+        return { pos: { x: 460, y: 119 } };
+    }
+
     return null;
 }
 
