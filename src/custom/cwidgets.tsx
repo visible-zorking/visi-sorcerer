@@ -5,7 +5,7 @@ import { ZStatePlus, ZObject } from '../visi/zstate';
 import { ObjectData, GlobalData } from '../visi/gametypes';
 import { ReactCtx, StackCallCtx } from '../visi/context';
 import { ArgShowObject, ArgShowProperty } from '../visi/actshowers';
-import { VarShowObject, VarShowProperty } from '../visi/globshow';
+import { VarShowObject, VarShowProperty, VarShowAction } from '../visi/globshow';
 import { gamedat_ids, gamedat_distances, gamedat_object_treesort } from '../visi/gamedat';
 
 export function contains_label(obj: ObjectData) : string
@@ -80,6 +80,21 @@ export function global_value_display(tag: string, value: number, glo: GlobalData
         return (
             <VarShowMazeCoord value={ value } />
         );
+
+    case 'MOVETABLE1':
+        return (
+            <VarShowCoalMoveTable value={ value } index={ 1 } />
+        );
+
+    case 'MOVETABLE2':
+        return (
+            <VarShowCoalMoveTable value={ value } index={ 2 } />
+        );
+
+    case 'MOVETABLE3':
+        return (
+            <VarShowCoalMoveTable value={ value } index={ 3 } />
+        );
     }
     
     return null;
@@ -145,3 +160,25 @@ function VarShowMazeCoord({ value }: { value:number })
     );
 }
 
+function VarShowCoalMoveTable({ value, index }: { value:number, index:number })
+{
+    let rctx = useContext(ReactCtx);
+    let move = rctx.zstate.specifics.move_table[index-1];
+
+    return (
+        <span>
+            { (move[0] == 0) 
+              ? <i>no-action</i>
+              : <VarShowAction value={ move[0] } />
+            }
+            {' '}
+            {
+                (move[0] == 147)  // WALK
+                ? <VarShowProperty value={ move[1] } />
+                : <VarShowObject value={ move[1] } />
+            }
+            {' '}
+            <VarShowObject value={ move[2] } />
+        </span>
+    );
+}
