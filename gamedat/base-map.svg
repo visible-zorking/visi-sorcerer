@@ -56,34 +56,34 @@
 #roomlayer rect.Selected { fill:#FFD080; }
 #mobilelayer g.Offstage { display:none; }
 #connlayer .Invisible { display:none; }
-#gmazecubes rect { fill:#c3fffa; stroke:#006060; stroke-width:0.79374999; stroke-linejoin:round; paint-order:fill markers stroke; }
-#gmazecubes.Select1 #gm1 { fill:#F8C878; }
-#gmazecubes.Select2 #gm2 { fill:#F8C878; }
-#gmazecubes.Select3 #gm3 { fill:#F8C878; }
-#gmazecubes.Select4 #gm4 { fill:#F8C878; }
-#gmazecubes.Select5 #gm5 { fill:#F8C878; }
-#gmazecubes.Select6 #gm6 { fill:#F8C878; }
-#gmazecubes.Select7 #gm7 { fill:#F8C878; }
-#gmazecubes.Select8 #gm8 { fill:#F8C878; }
-#gmazecubes.Select9 #gm9 { fill:#F8C878; }
-#gmazecubes.Select10 #gm10 { fill:#F8C878; }
-#gmazecubes.Select11 #gm11 { fill:#F8C878; }
-#gmazecubes.Select12 #gm12 { fill:#F8C878; }
-#gmazecubes.Select13 #gm13 { fill:#F8C878; }
-#gmazecubes.Select14 #gm14 { fill:#F8C878; }
-#gmazecubes.Select15 #gm15 { fill:#F8C878; }
-#gmazecubes.Select16 #gm16 { fill:#F8C878; }
-#gmazecubes.Select17 #gm17 { fill:#F8C878; }
-#gmazecubes.Select18 #gm18 { fill:#F8C878; }
-#gmazecubes.Select19 #gm19 { fill:#F8C878; }
-#gmazecubes.Select20 #gm20 { fill:#F8C878; }
-#gmazecubes.Select21 #gm21 { fill:#F8C878; }
-#gmazecubes.Select22 #gm22 { fill:#F8C878; }
-#gmazecubes.Select23 #gm23 { fill:#F8C878; }
-#gmazecubes.Select24 #gm24 { fill:#F8C878; }
-#gmazecubes.Select25 #gm25 { fill:#F8C878; }
-#gmazecubes.Select26 #gm26 { fill:#F8C878; }
-#gmazecubes.Select27 #gm27 { fill:#F8C878; }
+#gmaze-cubes rect { fill:#c3fffa; stroke:#006060; stroke-width:0.79374999; stroke-linejoin:round; paint-order:fill markers stroke; }
+#gmaze-cubes.Select1 #gm1 { fill:#F8C878; }
+#gmaze-cubes.Select2 #gm2 { fill:#F8C878; }
+#gmaze-cubes.Select3 #gm3 { fill:#F8C878; }
+#gmaze-cubes.Select4 #gm4 { fill:#F8C878; }
+#gmaze-cubes.Select5 #gm5 { fill:#F8C878; }
+#gmaze-cubes.Select6 #gm6 { fill:#F8C878; }
+#gmaze-cubes.Select7 #gm7 { fill:#F8C878; }
+#gmaze-cubes.Select8 #gm8 { fill:#F8C878; }
+#gmaze-cubes.Select9 #gm9 { fill:#F8C878; }
+#gmaze-cubes.Select10 #gm10 { fill:#F8C878; }
+#gmaze-cubes.Select11 #gm11 { fill:#F8C878; }
+#gmaze-cubes.Select12 #gm12 { fill:#F8C878; }
+#gmaze-cubes.Select13 #gm13 { fill:#F8C878; }
+#gmaze-cubes.Select14 #gm14 { fill:#F8C878; }
+#gmaze-cubes.Select15 #gm15 { fill:#F8C878; }
+#gmaze-cubes.Select16 #gm16 { fill:#F8C878; }
+#gmaze-cubes.Select17 #gm17 { fill:#F8C878; }
+#gmaze-cubes.Select18 #gm18 { fill:#F8C878; }
+#gmaze-cubes.Select19 #gm19 { fill:#F8C878; }
+#gmaze-cubes.Select20 #gm20 { fill:#F8C878; }
+#gmaze-cubes.Select21 #gm21 { fill:#F8C878; }
+#gmaze-cubes.Select22 #gm22 { fill:#F8C878; }
+#gmaze-cubes.Select23 #gm23 { fill:#F8C878; }
+#gmaze-cubes.Select24 #gm24 { fill:#F8C878; }
+#gmaze-cubes.Select25 #gm25 { fill:#F8C878; }
+#gmaze-cubes.Select26 #gm26 { fill:#F8C878; }
+#gmaze-cubes.Select27 #gm27 { fill:#F8C878; }
 </style>
   <defs
      id="defs1">
@@ -1557,7 +1557,7 @@
        y="174.62505"
        ry="2.6458294" />
     <g
-       id="gmazecubes">
+       id="gmaze-cubes">
       <rect
          id="gm7"
          width="5.2916617"
