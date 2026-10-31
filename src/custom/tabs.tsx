@@ -16,6 +16,8 @@ import { SourceFileList } from '../visi/filelist';
 import { AboutPage } from './about';
 import { FeeliesPage } from './feelies';
 
+import { map_adjustments } from './modgame';
+
 const tab_list = [
     [ 'activity', 'Activity' ],
     [ 'objtree', 'World' ],
@@ -69,7 +71,7 @@ export function TabbedPane()
         tabcontent = <CallActivity />;
         break;
     case 'map':
-        tabcontent = <GameMap />;
+        tabcontent = <GameMap extras={ map_adjustments } />;
         break;
     case 'globals':
         tabcontent = <GlobalState />;
