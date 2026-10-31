@@ -56,8 +56,7 @@
 #roomlayer rect.Selected { fill:#FFD080; }
 #mobilelayer g.Offstage { display:none; }
 #connlayer .Invisible { display:none; }
-#connlayer .Drawn { fill:none; stroke:#4D4D4D; stroke-width:1.05833; stroke-linecap:butt; }
-#connlayer .Erased { fill:none; stroke:#DDDDDD; stroke-width:1.05833; stroke-linecap:butt; stroke-dasharray:1.05833,1.05833; }
+#gmazecubes rect { fill:#c3fffa; stroke:#004040; stroke-width:0.79374999; stroke-linejoin:round; paint-order:fill markers stroke; }
 </style>
   <defs
      id="defs1">
@@ -1431,189 +1430,162 @@
     <g
        id="gmazecubes">
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm7"
          width="5.2916617"
          height="5.2916617"
          x="455.08331"
          y="156.10417" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm8"
          width="5.2916522"
          height="5.2916465"
          x="464.34372"
          y="156.10417" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm9"
          width="5.2916727"
          height="5.2916465"
          x="473.60413"
          y="156.10417" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm4"
          width="5.2916617"
          height="5.2916727"
          x="455.08331"
          y="146.84375" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm5"
          width="5.2916522"
          height="5.2916574"
          x="464.34372"
          y="146.84375" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm6"
          width="5.2916727"
          height="5.2916574"
          x="473.60413"
          y="146.84375" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm1"
          width="5.2916617"
          height="5.2916684"
          x="455.08331"
          y="137.58333" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm2"
          width="5.2916522"
          height="5.2916532"
          x="464.34372"
          y="137.58333" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm3"
          width="5.2916727"
          height="5.2916532"
          x="473.60413"
          y="137.58333" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm16"
          width="5.2916522"
          height="5.2916536"
          x="464.34372"
          y="124.35417" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm17"
          width="5.2916322"
          height="5.2916536"
          x="474.92706"
          y="124.35417" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm18"
          width="5.2916737"
          height="5.2916384"
          x="485.51038"
          y="124.35417" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm13"
          width="5.2916522"
          height="5.2916746"
          x="464.34372"
          y="113.77084" />
       <rect
-         style="fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linejoin:round;stroke-dasharray:none;paint-order:fill markers stroke"
          id="gm14"
          width="5.2916322"
          height="5.2916746"
          x="474.92706"
          y="113.77084" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm15"
          width="5.2916737"
          height="5.2916594"
          x="485.51038"
          y="113.77084" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm10"
          width="5.2916522"
          height="5.2916574"
          x="464.34372"
          y="103.18751" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm11"
          width="5.2916322"
          height="5.2916727"
          x="474.92706"
          y="103.18751" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm12"
          width="5.2916737"
          height="5.2916574"
          x="485.51038"
          y="103.18751" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm25"
          width="5.2916522"
          height="5.291666"
          x="474.92706"
          y="89.958336" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm26"
          width="5.2916532"
          height="5.2916584"
          x="486.83331"
          y="89.958336" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm27"
          width="5.2916536"
          height="5.291666"
          x="498.73956"
          y="89.958336" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm22"
          width="5.2916522"
          height="5.2916665"
          x="474.92706"
          y="78.052086" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm23"
          width="5.2916532"
          height="5.2916589"
          x="486.83331"
          y="78.052086" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm24"
          width="5.2916536"
          height="5.2916665"
          x="498.73956"
          y="78.052086" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm19"
          width="5.2916522"
          height="5.2916522"
          x="474.92706"
          y="66.145836" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm20"
          width="5.2916532"
          height="5.2916598"
          x="486.83331"
          y="66.145836" />
       <rect
-         style="font-variation-settings:normal;opacity:1;fill:#c3fffa;fill-opacity:1;stroke:#4d4d4d;stroke-width:0.79374999;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;stop-color:#000000;stop-opacity:1"
          id="gm21"
          width="5.2916536"
          height="5.2916675"
