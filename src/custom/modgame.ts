@@ -14,8 +14,15 @@ export function map_adjustments(zstate: ZStatePlus): ExtraToggle[]
     if (zstate.globals[0] == 255) {  // HERE == GLASS-MAZE
         cla = 'Select' + zstate.globals[54];  // ROOM-NUMBER
     }
+
+    let precla = zstate.globals[57] ? 'Hidden' : 'Visible';  // MAZE-CROSSED
+    let postcla = zstate.globals[57] ? 'Visible' : 'Hidden';  // MAZE-CROSSED
     
-    let ls = [ { id: 'gmazecubes', class: cla } ];
+    let ls = [
+        { id: 'gmaze-cubes', class: cla },
+        { id: 'gmaze-pre', class: precla },
+        { id: 'gmaze-post', class: postcla },
+    ];
     
     return ls;
 }

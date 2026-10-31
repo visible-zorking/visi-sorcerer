@@ -56,6 +56,8 @@
 #roomlayer rect.Selected { fill:#FFD080; }
 #mobilelayer g.Offstage { display:none; }
 #connlayer .Invisible { display:none; }
+#gmaze-pre.Hidden { display: none; }
+#gmaze-post.Hidden { display: none; }
 #gmaze-cubes rect { fill:#c3fffa; stroke:#006060; stroke-width:0.79374999; stroke-linejoin:round; paint-order:fill markers stroke; }
 #gmaze-cubes.Select1 #gm1 { fill:#F8C878; }
 #gmaze-cubes.Select2 #gm2 { fill:#F8C878; }
