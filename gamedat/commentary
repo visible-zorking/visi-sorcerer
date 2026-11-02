@@ -53,6 +53,9 @@ rtn:JIGS-UP: This routine handles the player’s demise, including your initial 
 	If the [~glob:WINNER] is protected by `GASPAR` (see [glob:RESURRECTION-ROOM]), the death is avoided – unless the second argument is set, which indicates that you died of starvation and immediately die again. A few locations are also too dangerous to be resurrected in.
 	As in *Enchanter*, there is no [~glob:SCORE] penalty for dying. Unlike *Enchanter*, you can be resurrected any number of times, as long as you remember to `GASPAR`.
 
+rtn:RANDOMIZE-OBJECTS: If you die and are resurrected, you keep your possessions, except that scrolls are left in the room where you died.
+	(The process is not in fact random. The name is left over from *Zork*, where your possessions were scattered.)
+
 glob:RESURRECTION-ROOM: The last room in which you cast `GASPAR`. If you die, you will be resurrected here. Remember to `GASPAR` again before moving on!
 
 rtn:FINISH: This is called when the game is really, finally over. Display your score and offer the traditional `RESTORE`/`RESTART`/`QUIT` option.
@@ -140,6 +143,8 @@ rtn:FORGET-SPELL: Randomly forget one spell, but *not* the spell passed as an ar
 
 glob:FORGET-TBL: Temporary storage used by [rtn:FORGET-SPELL]. To forget a random spell, the game must build a list of your memorized spells including duplicates.
 
+obj:GASPAR-SPELL: In *Enchanter*, if (when) you got yourself killed, Belboz would helpfully resurrect you. That wouldn’t make sense here! So you need your own self-resurrecting spell.
+
 rtn:V-SWANZO: Many spell routines call this one to print a default “nothing happens” message.
 
 
@@ -155,7 +160,11 @@ glob:VEZZAS: A table of future visions.
 	This table is dynamic; every time you experience an event, its entry is deleted. By the time you reach the endgame, only the last two visions (which refer to *Spellbreaker*) remain available. 
 
 
-src:PARK-30: 1980s culture footnote: *Gorky Park* was the title of a well-known novel and movie.
+rtn:V-RESEARCH: This handles the `LOOK UP` action for the Encyclopedia.
+	About 25 objects in the game have custom `RESEARCH` responses. But the Encyclopedia has more than 60 entries. How does it manage this trick? A bunch of *room* objects double as Encyclopedia entries! For example, [~obj:COAL-MINE-1] has the synonyms `KING ENTHAR`. Rooms are not normally in scope; you can’t type `EXAMINE ENTHARION` while you’re in the room. But the `LOOK UP` verb is rigged to work on any room in the game. So `LOOK UP ENTHARION` will catch [~obj:COAL-MINE-1] and this routine will display the correct response. 
+
+
+src:PARK-30: 1980s culture footnote: *Gorky Park* was the title of a high-profile novel and movie.
 
 
 rtn:MAZE-TO-TABLE: This routine shifts objects from [~obj:GLASS-MAZE] to the [glob:MAZE-TABLE] array when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
@@ -166,6 +175,12 @@ rtn:TABLE-TO-MAZE: This routine shifts objects from the [glob:MAZE-TABLE] array 
 glob:MAZE-TABLE: Objects are juggled to and from this array as you move around the Glass Maze. This allows the [~obj:GLASS-MAZE] room to represent 27 apparently-distinct maze cubicles. (See [rtn:TABLE-TO-MAZE], [rtn:TABLE-TO-MAZE].)
 
 obj:DORN-BEAST: The dorn-beast’s name was a reference to Mike Dornbrook, founder of the Zork Users Group and later Infocom’s marketing director. I do not know whether he has a hypnotic stare in real life.
+
+
+glob:MOVE-ONE-TABLE: ###
+
+rtn:DATA-TO-TABLE: ###
+
 
 
 obj:LOCAL-OBJECTS: *Bug:* The [~obj:STAIRS] is defined as being in `LOCAL-OBJECTS`, rather than [~obj:LOCAL-GLOBALS]. This accidentally creates `LOCAL-OBJECTS` as a nameless object which cannot be referred to.
