@@ -177,10 +177,17 @@ glob:MAZE-TABLE: Objects are juggled to and from this array as you move around t
 obj:DORN-BEAST: The dorn-beast’s name was a reference to Mike Dornbrook, founder of the Zork Users Group and later Infocom’s marketing director. I do not know whether he has a hypnotic stare in real life.
 
 
-glob:MOVE-ONE-TABLE: ###
+glob:MOVE-ONE-TABLE: These three tables store your actions for the three turns that your [~obj:OLDER-SELF] is present in the [~obj:COAL-BIN-ROOM]. The actions can then be repeated by your [~obj:YOUNGER-SELF] when you return. (See [rtn:YOUNGER-ACTIONS].)
 
-rtn:DATA-TO-TABLE: ###
+rtn:DATA-TO-TABLE: Store your current action in one of the three move tables ([~glob:MOVE-ONE-TABLE], [~glob:MOVE-TWO-TABLE], [~glob:MOVE-THREE-TABLE]).
+	This happens for each of the three turns that your [~obj:OLDER-SELF] is present in the [~obj:COAL-BIN-ROOM]. The actions can then be repeated by your [~obj:YOUNGER-SELF] when you return. (See [rtn:YOUNGER-ACTIONS].)
 
+rtn:YOUNGER-ACTIONS: Narrate one of the actions that you took in front of your [~obj:OLDER-SELF] — only now it’s your [~obj:YOUNGER-SELF] doing it. The actions are stored in the three move tables ([~glob:MOVE-ONE-TABLE], [~glob:MOVE-TWO-TABLE], [~glob:MOVE-THREE-TABLE]).
+
+rtn:SPELL-BOOK-PASS-OFF-CHECK: Check whether this is the turn that you handed your [~obj:OLDER-SELF] your spell book. When you return, grabbing or asking for the book is successful on this turn.
+
+rtn:CHUTE-EXIT-F: This part of the puzzle (tying the rope to climb down the chute) is taken from the original MIT *Zork*. The timber can be found in *Zork 1* and *Zork 3*, but it had no purpose until now.
+	Note that while the coal mine is similar to *Zork 1*, the layout and details are different. Plus we’re on the opposite side of the Flathead Ocean. So we aren’t revisiting the same location. 
 
 
 obj:LOCAL-OBJECTS: *Bug:* The [~obj:STAIRS] is defined as being in `LOCAL-OBJECTS`, rather than [~obj:LOCAL-GLOBALS]. This accidentally creates `LOCAL-OBJECTS` as a nameless object which cannot be referred to.
