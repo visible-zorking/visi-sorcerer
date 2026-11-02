@@ -147,6 +147,11 @@ obj:GASPAR-SPELL: In *Enchanter*, if (when) you got yourself killed, Belboz woul
 
 rtn:V-SWANZO: Many spell routines call this one to print a default “nothing happens” message.
 
+rtn:V-AIMFIZ: You can `AIMFIZ` any character mentioned in this part of the game, even in passing. The response to [AIMFIZ SERVANTS|~src:VERBS-2157] is an unexpected bit of depth.
+
+glob:MALYON-YONKED: `YONK` is notionally a powerful spell, but its only real effect in the game is to set this flag.
+
+
 
 obj:CHAMBER-OF-LIVING-DEATH: Death isn’t much of a punishment when you know a resurrection spell. These chambers allow Belboz to condemn you to eternal *game over*.
 
@@ -158,6 +163,10 @@ obj:DIAL: As the comment notes, the game uses the `DIAL` as a repository for all
 
 glob:VEZZAS: A table of future visions.
 	This table is dynamic; every time you experience an event, its entry is deleted. By the time you reach the endgame, only the last two visions (which refer to *Spellbreaker*) remain available. 
+
+
+glob:MAILMAN-FOLLOW: You can `FOLLOW MAILMAN` immediately after seeing him in the Lobby. This doesn’t let you leave the Guild Hall, but the game understands the command as *trying* to, which is a nice touch.
+	(If you really want to follow him, `AIMFIZ` will work. Turns out mail delivery is a [high-risk activity|~src:VERBS-2157] in Quendor. See also *Wishbringer*.)
 
 
 rtn:V-RESEARCH: This handles the `LOOK UP` action for the Encyclopedia.
@@ -201,3 +210,7 @@ obj:WHEEL: See the “Feelies” tab for the game package text of the Infotater.
 	This object tries to use the word `BOUND` as an adjective. However, the dictionary entry lacks the adjective flag for some reason.
 
 rtn:INFOTATER-NOTE: See the “Feelies” tab for the game package text of the Infotater.
+
+src:BELBOZ-1: I have no idea why this file called `BELBOZ.ZIL`. It’s part of the very long stretch in the middle of the game that has nothing to do with Belboz; he’s not mentioned once in this file.
+
+obj:WAXER: *Sorcerer* has an awful lot of red herrings, but the floor waxer is the herringest.
