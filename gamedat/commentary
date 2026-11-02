@@ -182,6 +182,10 @@ src:PARK-30: 1980s culture footnote: *Gorky Park* was the title of a high-profil
 
 src:PARK-530: “Daylight” is a mistake, as Bozbarland is entirely underground.
 
+src:PARK-718: Why not call [~rtn:PICK-ONE] three times? It would be shorter and easier to read. It’s possible Meretzky didn’t think of it, but it might be that he was working around a weakness in the eight-bit random number generators of the era.
+
+src:PARK-763: In theory you can pay either gnome first and still finish the game. But retrieving the [~obj:ZORKMID] from the highway gnome is easy. Getting it back from the [~obj:SLOT-MACHINE] is a probabilistic headache. You have to roll three-of-a-kind – but not three pots of gold, please.
+
 glob:SLOT-MACHINE-TABLE: All these objects are from *Zork 1*, except the noisome stew, which is mentioned in [Enchanter|relative:../enchanter/#RTN:HOVEL-KLUDGE].
 
 
