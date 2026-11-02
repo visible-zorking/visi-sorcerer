@@ -149,6 +149,8 @@ rtn:V-SWANZO: Many spell routines call this one to print a default “nothing ha
 
 rtn:V-AIMFIZ: You can `AIMFIZ` any character mentioned in this part of the game, even in passing. The response to [AIMFIZ SERVANTS|~src:VERBS-2157] is an unexpected bit of depth.
 
+obj:AIMFIZ-SPELL: `AIMFIZ` is of course the reverse of the `ZIFMIA` spell found in *Enchanter*.
+
 glob:MALYON-YONKED: `YONK` is notionally a powerful spell, but its only real effect in the game is to set this flag.
 
 
@@ -177,6 +179,10 @@ src:VERBS-1248: Gabrielle Accardi was Infocom’s Sales Development Manager. Her
 
 
 src:PARK-30: 1980s culture footnote: *Gorky Park* was the title of a high-profile novel and movie.
+
+src:PARK-530: “Daylight” is a mistake, as Bozbarland is entirely underground.
+
+glob:SLOT-MACHINE-TABLE: All these objects are from *Zork 1*, except the noisome stew, which is mentioned in [Enchanter|relative:../enchanter/#RTN:HOVEL-KLUDGE].
 
 
 rtn:MAZE-TO-TABLE: This routine shifts objects from [~obj:GLASS-MAZE] to the [glob:MAZE-TABLE] array when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
@@ -214,3 +220,5 @@ rtn:INFOTATER-NOTE: See the “Feelies” tab for the game package text of the I
 src:BELBOZ-1: I have no idea why this file called `BELBOZ.ZIL`. It’s part of the very long stretch in the middle of the game that has nothing to do with Belboz; he’s not mentioned once in this file.
 
 obj:WAXER: *Sorcerer* has an awful lot of red herrings, but the floor waxer is the herringest.
+
+src:GUILD-712: “Z5” as in “Zork 5”, which this game sort of is.
