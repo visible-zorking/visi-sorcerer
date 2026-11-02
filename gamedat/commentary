@@ -163,6 +163,9 @@ glob:VEZZAS: A table of future visions.
 rtn:V-RESEARCH: This handles the `LOOK UP` action for the Encyclopedia.
 	About 25 objects in the game have custom `RESEARCH` responses. But the Encyclopedia has more than 60 entries. How does it manage this trick? A bunch of *room* objects double as Encyclopedia entries! For example, [~obj:COAL-MINE-1] has the synonyms `KING ENTHAR`. Rooms are not normally in scope; you can’t type `EXAMINE ENTHARION` while you’re in the room. But the `LOOK UP` verb is rigged to work on any room in the game. So `LOOK UP ENTHARION` will catch [~obj:COAL-MINE-1] and this routine will display the correct response. 
 
+src:VERBS-1248: Gabrielle Accardi was Infocom’s Sales Development Manager. Her name also turns up in the *Planetfall* feelies as the planet [Accardi-3|https://ia801405.us.archive.org/15/items/Infocom_Planetfall_Apple/postcards-0-front.jpg].
+	Long after Infocom shut down, I ran into Gabrielle Accardi at a job interview at a random Cambridge tech company. She was pleased that I had interactive fiction tools on my resume. I didn’t get the job though.
+
 
 src:PARK-30: 1980s culture footnote: *Gorky Park* was the title of a high-profile novel and movie.
 
@@ -174,7 +177,7 @@ rtn:TABLE-TO-MAZE: This routine shifts objects from the [glob:MAZE-TABLE] array 
 
 glob:MAZE-TABLE: Objects are juggled to and from this array as you move around the Glass Maze. This allows the [~obj:GLASS-MAZE] room to represent 27 apparently-distinct maze cubicles. (See [rtn:TABLE-TO-MAZE], [rtn:TABLE-TO-MAZE].)
 
-obj:DORN-BEAST: The dorn-beast’s name was a reference to Mike Dornbrook, founder of the Zork Users Group and later Infocom’s marketing director. I do not know whether he has a hypnotic stare in real life.
+obj:DORN-BEAST: The dorn-beast’s name is a reference to Mike Dornbrook, founder of the Zork Users Group and later Infocom’s marketing director. I do not know whether he has a hypnotic stare in real life.
 
 
 glob:MOVE-ONE-TABLE: These three tables store your actions for the three turns that your [~obj:OLDER-SELF] is present in the [~obj:COAL-BIN-ROOM]. The actions can then be repeated by your [~obj:YOUNGER-SELF] when you return. (See [rtn:YOUNGER-ACTIONS].)
