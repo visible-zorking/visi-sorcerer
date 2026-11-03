@@ -189,12 +189,16 @@ src:PARK-763: In theory you can pay either gnome first and still finish the game
 glob:SLOT-MACHINE-TABLE: All these objects are from *Zork 1*, except the noisome stew, which is mentioned in [Enchanter|relative:../enchanter/#RTN:HOVEL-KLUDGE].
 
 
-rtn:MAZE-TO-TABLE: This routine shifts objects from [~obj:GLASS-MAZE] to the [glob:MAZE-TABLE] array when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
+obj:GLASS-MAZE: As is now standard practice for Infocom, this room represents all 27 apparently-distinct maze cubicles. (See [rtn:TABLE-TO-MAZE], [rtn:TABLE-TO-MAZE].)
+	The “Maze of Glass” was originally proposed as a puzzle concept for *Enchanter*, but they went with the “Malleable Maze” instead. See the [Enchanter design document|https://github.com/historicalsource/enchanter/blob/472c3b938010e0beb54189284e35ab9ac1bba25e/enchanter.txt#L329].
+	(The same doc mentions adapting the “Coal Chute” from MIT Zork, but the time travel gimmick has not yet turned up.)
 
-rtn:TABLE-TO-MAZE: This routine shifts objects from the [glob:MAZE-TABLE] array to [~obj:GLASS-MAZE] when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
+rtn:MAZE-TO-TABLE: This routine shifts objects from [obj:GLASS-MAZE] to the [glob:MAZE-TABLE] array when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
+
+rtn:TABLE-TO-MAZE: This routine shifts objects from the [glob:MAZE-TABLE] array to [obj:GLASS-MAZE] when you move within the Glass Maze. See [rtn:TABLE-TO-MAZE] for the reverse.
 	The routine initializes the `TABLE` local variable to the global [glob:MAZE-TABLE]. Doing this is the source of a hideous [bug in Infidel|https://blog.zarfhome.com/2026/10/infidel-goes-wild], and technically this routine suffers from the same bug. However, the `TABLE` variable is never used; the routine code refers directly to [glob:MAZE-TABLE]. So in *Sorcerer*, the bug has no effect. Objects go where they’re supposed to.
 
-glob:MAZE-TABLE: Objects are juggled to and from this array as you move around the Glass Maze. This allows the [~obj:GLASS-MAZE] room to represent 27 apparently-distinct maze cubicles. (See [rtn:TABLE-TO-MAZE], [rtn:TABLE-TO-MAZE].)
+glob:MAZE-TABLE: Objects are juggled to and from this array as you move around the Glass Maze. This allows the [obj:GLASS-MAZE] room to represent 27 apparently-distinct maze cubicles. (See [rtn:TABLE-TO-MAZE], [rtn:TABLE-TO-MAZE].)
 
 obj:DORN-BEAST: The dorn-beast’s name is a reference to Mike Dornbrook, founder of the Zork Users Group and later Infocom’s marketing director. I do not know whether he has a hypnotic stare in real life.
 
@@ -226,3 +230,4 @@ src:BELBOZ-1: I have no idea why this file called `BELBOZ.ZIL`. It’s part of t
 obj:WAXER: *Sorcerer* has an awful lot of red herrings, but the floor waxer is the herringest.
 
 src:GUILD-712: “Z5” as in “Zork 5”, which this game sort of is.
+
