@@ -25,13 +25,13 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="true"
-     inkscape:zoom="2"
-     inkscape:cx="1926.75"
-     inkscape:cy="463.5"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="968.73629"
+     inkscape:cy="1619.2745"
      inkscape:window-width="2240"
      inkscape:window-height="1220"
      inkscape:window-x="136"
-     inkscape:window-y="26"
+     inkscape:window-y="0"
      inkscape:window-maximized="0"
      inkscape:current-layer="connlayer"
      showguides="false">
@@ -536,7 +536,7 @@
        id="path207" />
     <path
        style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#4d4d4d;stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;marker-end:url(#marker46);paint-order:stroke fill markers"
-       d="m 235.47916,365.12506 v 23.81249 c 0,39.6875 42.33333,84.66667 89.95833,84.66667 H 365.125"
+       d="m 285.74998,365.12502 v 44.97917 c 0,39.6875 2.64584,63.50001 39.68751,63.50003 H 365.125"
        id="path208"
        sodipodi:nodetypes="cccc" />
     <path
